@@ -1,0 +1,6902 @@
+{
+  "261.0": [
+    {
+      "id": "261.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "261.1": [
+    {
+      "id": "261.1.0",
+      "nombre": "0-CONCEPCIÓN"
+    },
+    {
+      "id": "261.1.1",
+      "nombre": "1-BELÉN"
+    },
+    {
+      "id": "261.1.2",
+      "nombre": "2-AZOTEY"
+    },
+    {
+      "id": "261.1.3",
+      "nombre": "3-HORQUETA"
+    },
+    {
+      "id": "261.1.4",
+      "nombre": "4-STO. JOSE F. LOPEZ"
+    },
+    {
+      "id": "261.1.5",
+      "nombre": "5-LORETO"
+    },
+    {
+      "id": "261.1.6",
+      "nombre": "6-SAN CARLOS DEL APA"
+    },
+    {
+      "id": "261.1.7",
+      "nombre": "7-SAN LAZARO"
+    },
+    {
+      "id": "261.1.8",
+      "nombre": "8-SAN ALFREDO"
+    },
+    {
+      "id": "261.1.9",
+      "nombre": "9-YBYYAÙ"
+    },
+    {
+      "id": "261.1.10",
+      "nombre": "10-PASO BARRETO"
+    },
+    {
+      "id": "261.1.11",
+      "nombre": "11-ARROYITO"
+    },
+    {
+      "id": "261.1.12",
+      "nombre": "12-PASO HORQUETA"
+    },
+    {
+      "id": "261.1.13",
+      "nombre": "13-ITACUA"
+    }
+  ],
+  "261.2": [
+    {
+      "id": "261.2.0",
+      "nombre": "0-SAN PEDRO DEL YCUAMANDYYU"
+    },
+    {
+      "id": "261.2.1",
+      "nombre": "1-25 DE DICIEMBRE"
+    },
+    {
+      "id": "261.2.3",
+      "nombre": "3-ANTEQUERA"
+    },
+    {
+      "id": "261.2.5",
+      "nombre": "5-CAPIIVARY"
+    },
+    {
+      "id": "261.2.7",
+      "nombre": "7-CHORE"
+    },
+    {
+      "id": "261.2.9",
+      "nombre": "9-GRAL. ELIZARDO AQUINO"
+    },
+    {
+      "id": "261.2.11",
+      "nombre": "11-GRAL. FRANCISCO RESQUIN"
+    },
+    {
+      "id": "261.2.13",
+      "nombre": "13-GUAJAYVI"
+    },
+    {
+      "id": "261.2.15",
+      "nombre": "15-ITACURUBI DEL ROSARIO"
+    },
+    {
+      "id": "261.2.16",
+      "nombre": "16-LIBERACION"
+    },
+    {
+      "id": "261.2.17",
+      "nombre": "17-LIMA"
+    },
+    {
+      "id": "261.2.19",
+      "nombre": "19-NUEVA GERMANIA"
+    },
+    {
+      "id": "261.2.21",
+      "nombre": "21-SAN ESTANISLAO"
+    },
+    {
+      "id": "261.2.22",
+      "nombre": "22-SAN VICENTE PANCHOLO"
+    },
+    {
+      "id": "261.2.23",
+      "nombre": "23-SAN PABLO"
+    },
+    {
+      "id": "261.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    },
+    {
+      "id": "261.2.25",
+      "nombre": "25-TACUATI"
+    },
+    {
+      "id": "261.2.27",
+      "nombre": "27-UNION"
+    },
+    {
+      "id": "261.2.29",
+      "nombre": "29-VILLA DEL ROSARIO"
+    },
+    {
+      "id": "261.2.31",
+      "nombre": "31-YATAITY DEL NORTE"
+    },
+    {
+      "id": "261.2.32",
+      "nombre": "32-YRYBUCUA"
+    },
+    {
+      "id": "261.2.33",
+      "nombre": "33-SAN JOSE DEL ROSARIO"
+    }
+  ],
+  "261.3": [
+    {
+      "id": "261.3.0",
+      "nombre": "0-CAACUPE"
+    },
+    {
+      "id": "261.3.1",
+      "nombre": "1-1º DE MARZO"
+    },
+    {
+      "id": "261.3.3",
+      "nombre": "3-ALTOS"
+    },
+    {
+      "id": "261.3.5",
+      "nombre": "5-ARROYOS Y ESTEROS"
+    },
+    {
+      "id": "261.3.7",
+      "nombre": "7-ATYRA"
+    },
+    {
+      "id": "261.3.9",
+      "nombre": "9-CARAGUATAY"
+    },
+    {
+      "id": "261.3.11",
+      "nombre": "11-EMBOSCADA"
+    },
+    {
+      "id": "261.3.13",
+      "nombre": "13-EUSEBIO AYALA"
+    },
+    {
+      "id": "261.3.15",
+      "nombre": "15-ISLA PUCU"
+    },
+    {
+      "id": "261.3.17",
+      "nombre": "17-ITACURUBI DE LA CORDILLERA"
+    },
+    {
+      "id": "261.3.19",
+      "nombre": "19-JUAN DE MENA"
+    },
+    {
+      "id": "261.3.21",
+      "nombre": "21-LOMA GRANDE"
+    },
+    {
+      "id": "261.3.23",
+      "nombre": "23-MBOCAYATY DEL YHAGUY"
+    },
+    {
+      "id": "261.3.25",
+      "nombre": "25-NUEVA COLOMBIA"
+    },
+    {
+      "id": "261.3.27",
+      "nombre": "27-PIRIBEBUY"
+    },
+    {
+      "id": "261.3.29",
+      "nombre": "29-SAN BERNARDINO"
+    },
+    {
+      "id": "261.3.31",
+      "nombre": "31-SAN JOSE OBRERO"
+    },
+    {
+      "id": "261.3.33",
+      "nombre": "33-SANTA ELENA"
+    },
+    {
+      "id": "261.3.35",
+      "nombre": "35-TOBATI"
+    },
+    {
+      "id": "261.3.37",
+      "nombre": "37-VALENZUELA"
+    }
+  ],
+  "261.4": [
+    {
+      "id": "261.4.0",
+      "nombre": "0-VILLARRICA"
+    },
+    {
+      "id": "261.4.1",
+      "nombre": "1-BORJA"
+    },
+    {
+      "id": "261.4.3",
+      "nombre": "3-CAP. MAURICIO JOSE TROCHE"
+    },
+    {
+      "id": "261.4.5",
+      "nombre": "5-CORONEL MARTINEZ"
+    },
+    {
+      "id": "261.4.7",
+      "nombre": "7-DR. BOTRELL"
+    },
+    {
+      "id": "261.4.9",
+      "nombre": "9-FELIX PEREZ CARDOZO"
+    },
+    {
+      "id": "261.4.11",
+      "nombre": "11-GRAL. EUGENIO A. GARAY"
+    },
+    {
+      "id": "261.4.13",
+      "nombre": "13-INDEPENDENCIA"
+    },
+    {
+      "id": "261.4.15",
+      "nombre": "15-ITAPE"
+    },
+    {
+      "id": "261.4.17",
+      "nombre": "17-ITURBE"
+    },
+    {
+      "id": "261.4.19",
+      "nombre": "19-JOSE A. FASSARDI"
+    },
+    {
+      "id": "261.4.21",
+      "nombre": "21-MBOCAYATY DEL GUAIRA"
+    },
+    {
+      "id": "261.4.23",
+      "nombre": "23-NATALICIO TALAVERA"
+    },
+    {
+      "id": "261.4.25",
+      "nombre": "25-ÑUMI"
+    },
+    {
+      "id": "261.4.27",
+      "nombre": "27-PASO YOVAI"
+    },
+    {
+      "id": "261.4.29",
+      "nombre": "29-SAN SALVADOR"
+    },
+    {
+      "id": "261.4.30",
+      "nombre": "30-TEBYCUARY"
+    },
+    {
+      "id": "261.4.31",
+      "nombre": "31-YATAITY DEL GUAIRA"
+    }
+  ],
+  "261.5": [
+    {
+      "id": "261.5.0",
+      "nombre": "0-CORONEL OVIEDO"
+    },
+    {
+      "id": "261.5.1",
+      "nombre": "1-3 DE FEBRERO"
+    },
+    {
+      "id": "261.5.3",
+      "nombre": "3-CAAGUAZU"
+    },
+    {
+      "id": "261.5.5",
+      "nombre": "5-CARAYAO"
+    },
+    {
+      "id": "261.5.7",
+      "nombre": "7-DR. CECILIO BAEZ"
+    },
+    {
+      "id": "261.5.9",
+      "nombre": "9-DR. J.EULOGIO ESTIGARRIBIA"
+    },
+    {
+      "id": "261.5.11",
+      "nombre": "11-DR. JUAN M. FRUTOS"
+    },
+    {
+      "id": "261.5.13",
+      "nombre": "13-JOSE DOMINGO OCAMPOS"
+    },
+    {
+      "id": "261.5.15",
+      "nombre": "15-LA PASTORA"
+    },
+    {
+      "id": "261.5.17",
+      "nombre": "17-MCAL. FRANCISCO S. LOPEZ"
+    },
+    {
+      "id": "261.5.19",
+      "nombre": "19-NUEVA LONDRES"
+    },
+    {
+      "id": "261.5.20",
+      "nombre": "20-NUEVA TOLEDO"
+    },
+    {
+      "id": "261.5.21",
+      "nombre": "21-R.I. 3 CORRALES"
+    },
+    {
+      "id": "261.5.23",
+      "nombre": "23-RAUL ARSENIO OVIEDO"
+    },
+    {
+      "id": "261.5.25",
+      "nombre": "25-REPATRIACION"
+    },
+    {
+      "id": "261.5.27",
+      "nombre": "27-SAN JOAQUIN"
+    },
+    {
+      "id": "261.5.29",
+      "nombre": "29-SAN JOSE DE LOS ARROYOS"
+    },
+    {
+      "id": "261.5.31",
+      "nombre": "31-STA.ROSA DEL MBUTUY"
+    },
+    {
+      "id": "261.5.33",
+      "nombre": "33-SIMON BOLIVAR"
+    },
+    {
+      "id": "261.5.34",
+      "nombre": "34-TEMBIAPORA"
+    },
+    {
+      "id": "261.5.35",
+      "nombre": "35-VAQUERIA"
+    },
+    {
+      "id": "261.5.37",
+      "nombre": "37-YHU"
+    }
+  ],
+  "261.6": [
+    {
+      "id": "261.6.0",
+      "nombre": "0-CAAZAPÀ"
+    },
+    {
+      "id": "261.6.1",
+      "nombre": "1-ABAÌ"
+    },
+    {
+      "id": "261.6.2",
+      "nombre": "2-3 DE MAYO"
+    },
+    {
+      "id": "261.6.3",
+      "nombre": "3-BUENA VISTA"
+    },
+    {
+      "id": "261.6.5",
+      "nombre": "5-DR. MOISÈS BERTONI"
+    },
+    {
+      "id": "261.6.7",
+      "nombre": "7-FULGENCIO YEGROS"
+    },
+    {
+      "id": "261.6.9",
+      "nombre": "9-GRAL.MORINIGO"
+    },
+    {
+      "id": "261.6.11",
+      "nombre": "11-MACIEL"
+    },
+    {
+      "id": "261.6.13",
+      "nombre": "13-SAN JUAN NEPOMUCENO"
+    },
+    {
+      "id": "261.6.15",
+      "nombre": "15-TAVAÌ"
+    },
+    {
+      "id": "261.6.17",
+      "nombre": "17-YUTY"
+    }
+  ],
+  "261.7": [
+    {
+      "id": "261.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "261.7.1",
+      "nombre": "1-ALTO VERA"
+    },
+    {
+      "id": "261.7.3",
+      "nombre": "3-BELLA VISTA"
+    },
+    {
+      "id": "261.7.5",
+      "nombre": "5-CAMBYRETA"
+    },
+    {
+      "id": "261.7.7",
+      "nombre": "7-CAPITAN MEZA"
+    },
+    {
+      "id": "261.7.9",
+      "nombre": "9-CAPITAN MIRANDA"
+    },
+    {
+      "id": "261.7.11",
+      "nombre": "11-CARLOS ANTONIO LOPEZ"
+    },
+    {
+      "id": "261.7.13",
+      "nombre": "13-CARMEN DEL PARANA"
+    },
+    {
+      "id": "261.7.15",
+      "nombre": "15-CORONEL BOGADO"
+    },
+    {
+      "id": "261.7.17",
+      "nombre": "17-EDELIRA"
+    },
+    {
+      "id": "261.7.19",
+      "nombre": "19-FRAM"
+    },
+    {
+      "id": "261.7.21",
+      "nombre": "21-GENERAL ARTIGAS"
+    },
+    {
+      "id": "261.7.23",
+      "nombre": "23-GENERAL DELGADO"
+    },
+    {
+      "id": "261.7.25",
+      "nombre": "25-HOHENAU"
+    },
+    {
+      "id": "261.7.27",
+      "nombre": "27-ITAPUA POTY"
+    },
+    {
+      "id": "261.7.29",
+      "nombre": "29-JESUS"
+    },
+    {
+      "id": "261.7.31",
+      "nombre": "31-JOSE LEANDRO OVIEDO"
+    },
+    {
+      "id": "261.7.33",
+      "nombre": "33-LA PAZ"
+    },
+    {
+      "id": "261.7.35",
+      "nombre": "35-MAYOR OTAÑO"
+    },
+    {
+      "id": "261.7.37",
+      "nombre": "37-NATALIO"
+    },
+    {
+      "id": "261.7.39",
+      "nombre": "39-NUEVA ALBORADA"
+    },
+    {
+      "id": "261.7.41",
+      "nombre": "41-OBLIGADO"
+    },
+    {
+      "id": "261.7.43",
+      "nombre": "43-PIRAPO"
+    },
+    {
+      "id": "261.7.45",
+      "nombre": "45-SAN COSME Y DAMIAN"
+    },
+    {
+      "id": "261.7.47",
+      "nombre": "47-SAN JUAN DEL PARANA"
+    },
+    {
+      "id": "261.7.49",
+      "nombre": "49-SAN PEDRO DEL PARANA"
+    },
+    {
+      "id": "261.7.51",
+      "nombre": "51-SAN RAFAEL DEL PARANA"
+    },
+    {
+      "id": "261.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    },
+    {
+      "id": "261.7.55",
+      "nombre": "55-TRINIDAD"
+    },
+    {
+      "id": "261.7.57",
+      "nombre": "57-YATYTAY"
+    }
+  ],
+  "261.8": [
+    {
+      "id": "261.8.0",
+      "nombre": "0-SAN JUAN BAUTISTA"
+    },
+    {
+      "id": "261.8.1",
+      "nombre": "1-AYOLAS"
+    },
+    {
+      "id": "261.8.3",
+      "nombre": "3-SAN IGNACIO"
+    },
+    {
+      "id": "261.8.5",
+      "nombre": "5-SAN MIGUEL"
+    },
+    {
+      "id": "261.8.7",
+      "nombre": "7-SAN PATRICIO"
+    },
+    {
+      "id": "261.8.9",
+      "nombre": "9-SANTA MARIA DE FE"
+    },
+    {
+      "id": "261.8.11",
+      "nombre": "11-SANTA ROSA"
+    },
+    {
+      "id": "261.8.13",
+      "nombre": "13-SANTIAGO"
+    },
+    {
+      "id": "261.8.15",
+      "nombre": "15-VILLA FLORIDA"
+    },
+    {
+      "id": "261.8.17",
+      "nombre": "17-YAVEVYRY"
+    }
+  ],
+  "261.9": [
+    {
+      "id": "261.9.0",
+      "nombre": "0-PARAGUARI"
+    },
+    {
+      "id": "261.9.1",
+      "nombre": "1-ACAHAY"
+    },
+    {
+      "id": "261.9.3",
+      "nombre": "3-CAAPUCU"
+    },
+    {
+      "id": "261.9.5",
+      "nombre": "5-CARAPEGUA"
+    },
+    {
+      "id": "261.9.7",
+      "nombre": "7-ESCOBAR"
+    },
+    {
+      "id": "261.9.9",
+      "nombre": "9-GRAL. BERNARDINO CABALLERO"
+    },
+    {
+      "id": "261.9.11",
+      "nombre": "11-LA COLMENA"
+    },
+    {
+      "id": "261.9.12",
+      "nombre": "12-MARIA ANTONIA"
+    },
+    {
+      "id": "261.9.13",
+      "nombre": "13-MBUYAPEY"
+    },
+    {
+      "id": "261.9.15",
+      "nombre": "15-PIRAYU"
+    },
+    {
+      "id": "261.9.17",
+      "nombre": "17-QUIINDY"
+    },
+    {
+      "id": "261.9.19",
+      "nombre": "19-QUYQUYHO"
+    },
+    {
+      "id": "261.9.21",
+      "nombre": "21-SAN ROQUE GONZALEZ"
+    },
+    {
+      "id": "261.9.23",
+      "nombre": "23-SAPUCAI"
+    },
+    {
+      "id": "261.9.25",
+      "nombre": "25-TEBICUARYMI"
+    },
+    {
+      "id": "261.9.27",
+      "nombre": "27-YAGUARON"
+    },
+    {
+      "id": "261.9.29",
+      "nombre": "29-YBYCUI"
+    },
+    {
+      "id": "261.9.31",
+      "nombre": "31-YBYTYMI"
+    }
+  ],
+  "261.10": [
+    {
+      "id": "261.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    },
+    {
+      "id": "261.10.1",
+      "nombre": "1-DR. J. L.  MALLORQUIN"
+    },
+    {
+      "id": "261.10.2",
+      "nombre": "2-DR. RAUL PEÑA"
+    },
+    {
+      "id": "261.10.3",
+      "nombre": "3-DOMINGO M. DE IRALA"
+    },
+    {
+      "id": "261.10.5",
+      "nombre": "5-HERNANDARIAS"
+    },
+    {
+      "id": "261.10.7",
+      "nombre": "7-IRUÑA"
+    },
+    {
+      "id": "261.10.9",
+      "nombre": "9-ITAKYRY"
+    },
+    {
+      "id": "261.10.11",
+      "nombre": "11-JUAN E. O’LEARY"
+    },
+    {
+      "id": "261.10.13",
+      "nombre": "13-LOS CEDRALES"
+    },
+    {
+      "id": "261.10.15",
+      "nombre": "15-MBARACAYU"
+    },
+    {
+      "id": "261.10.17",
+      "nombre": "17-MINGA GUAZU"
+    },
+    {
+      "id": "261.10.19",
+      "nombre": "19-MINGA PORA"
+    },
+    {
+      "id": "261.10.21",
+      "nombre": "21-NARANJAL"
+    },
+    {
+      "id": "261.10.23",
+      "nombre": "23-ÑACUNDAY"
+    },
+    {
+      "id": "261.10.25",
+      "nombre": "25-PRESIDENTE FRANCO"
+    },
+    {
+      "id": "261.10.27",
+      "nombre": "27-SAN ALBERTO"
+    },
+    {
+      "id": "261.10.29",
+      "nombre": "29-SAN CRISTOBAL"
+    },
+    {
+      "id": "261.10.30",
+      "nombre": "30-SANTA FE DEL PARANA"
+    },
+    {
+      "id": "261.10.31",
+      "nombre": "31-SANTA RITA"
+    },
+    {
+      "id": "261.10.33",
+      "nombre": "33-SANTA ROSA DEL MONDAY"
+    },
+    {
+      "id": "261.10.34",
+      "nombre": "34-TAVAPY"
+    },
+    {
+      "id": "261.10.35",
+      "nombre": "35-YGUAZU"
+    }
+  ],
+  "261.11": [
+    {
+      "id": "261.11.0",
+      "nombre": "0-AREGUA"
+    },
+    {
+      "id": "261.11.1",
+      "nombre": "1-CAPIATA"
+    },
+    {
+      "id": "261.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "261.11.5",
+      "nombre": "5-GUARAMBARE"
+    },
+    {
+      "id": "261.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "261.11.9",
+      "nombre": "9-ITAUGUA"
+    },
+    {
+      "id": "261.11.11",
+      "nombre": "11-J. AUGUSTO SALDIVAR"
+    },
+    {
+      "id": "261.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "261.11.15",
+      "nombre": "15-LIMPIO"
+    },
+    {
+      "id": "261.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "261.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "261.11.21",
+      "nombre": "21-NUEVA ITALIA"
+    },
+    {
+      "id": "261.11.23",
+      "nombre": "23-ÑEMBY"
+    },
+    {
+      "id": "261.11.25",
+      "nombre": "25-SAN ANTONIO"
+    },
+    {
+      "id": "261.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "261.11.29",
+      "nombre": "29-VILLA ELISA"
+    },
+    {
+      "id": "261.11.31",
+      "nombre": "31-VILLETA"
+    },
+    {
+      "id": "261.11.33",
+      "nombre": "33-YPACARAI"
+    },
+    {
+      "id": "261.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "261.12": [
+    {
+      "id": "261.12.0",
+      "nombre": "0-PILAR"
+    },
+    {
+      "id": "261.12.1",
+      "nombre": "1-ALBERDI"
+    },
+    {
+      "id": "261.12.3",
+      "nombre": "3-CERRITO"
+    },
+    {
+      "id": "261.12.5",
+      "nombre": "5-DESMOCHADOS"
+    },
+    {
+      "id": "261.12.7",
+      "nombre": "7-GRAL. JOSE E. DIAZ"
+    },
+    {
+      "id": "261.12.9",
+      "nombre": "9-GUAZU CUA"
+    },
+    {
+      "id": "261.12.11",
+      "nombre": "11-HUMAITA"
+    },
+    {
+      "id": "261.12.13",
+      "nombre": "13-ISLA UMBU"
+    },
+    {
+      "id": "261.12.15",
+      "nombre": "15-LAURELES"
+    },
+    {
+      "id": "261.12.17",
+      "nombre": "17-MAYOR J. MARTINEZ"
+    },
+    {
+      "id": "261.12.19",
+      "nombre": "19-PASO DE PATRIA"
+    },
+    {
+      "id": "261.12.21",
+      "nombre": "21-SAN JUAN BAUTISTA DEL ÑEEMBUCU"
+    },
+    {
+      "id": "261.12.23",
+      "nombre": "23-TACUARAS"
+    },
+    {
+      "id": "261.12.25",
+      "nombre": "25-VILLA FRANCA"
+    },
+    {
+      "id": "261.12.27",
+      "nombre": "27-VILLA OLIVA"
+    },
+    {
+      "id": "261.12.29",
+      "nombre": "29-VILLALBIN"
+    }
+  ],
+  "261.13": [
+    {
+      "id": "261.13.0",
+      "nombre": "0-PEDRO J. CABALLERO"
+    },
+    {
+      "id": "261.13.1",
+      "nombre": "1-BELLA VISTA"
+    },
+    {
+      "id": "261.13.3",
+      "nombre": "3-CAPITAN BADO"
+    },
+    {
+      "id": "261.13.4",
+      "nombre": "4-ZANJA PYTA"
+    },
+    {
+      "id": "261.13.5",
+      "nombre": "5-KARAPAI"
+    },
+    {
+      "id": "261.13.6",
+      "nombre": "6-CERRO CORA"
+    }
+  ],
+  "261.14": [
+    {
+      "id": "261.14.0",
+      "nombre": "0-SALTO DEL GUAIRA"
+    },
+    {
+      "id": "261.14.1",
+      "nombre": "1-CORPUS CHRISTI"
+    },
+    {
+      "id": "261.14.3",
+      "nombre": "3-FRANCISCO CABALLERO ALVAREZ"
+    },
+    {
+      "id": "261.14.5",
+      "nombre": "5-ITANARA"
+    },
+    {
+      "id": "261.14.7",
+      "nombre": "7-KATUETE"
+    },
+    {
+      "id": "261.14.9",
+      "nombre": "9-LA PALOMA"
+    },
+    {
+      "id": "261.14.11",
+      "nombre": "11-NUEVA ESPERANZA"
+    },
+    {
+      "id": "261.14.12",
+      "nombre": "12-MARACANA"
+    },
+    {
+      "id": "261.14.13",
+      "nombre": "13-VILLA SAN ISIDRO CURUGUATY"
+    },
+    {
+      "id": "261.14.14",
+      "nombre": "14-PUERTO ADELA"
+    },
+    {
+      "id": "261.14.15",
+      "nombre": "15-VILLA YGATIMI"
+    },
+    {
+      "id": "261.14.16",
+      "nombre": "16-YASY CAÑY"
+    },
+    {
+      "id": "261.14.17",
+      "nombre": "17-YPE JHU"
+    },
+    {
+      "id": "261.14.18",
+      "nombre": "18-YBYRAROVANA"
+    },
+    {
+      "id": "261.14.19",
+      "nombre": "19-YBY PYTA"
+    },
+    {
+      "id": "261.14.20",
+      "nombre": "20-LAUREL"
+    }
+  ],
+  "261.15": [
+    {
+      "id": "261.15.0",
+      "nombre": "0-VILLA HAYES"
+    },
+    {
+      "id": "261.15.1",
+      "nombre": "1-BENJAMIN ACEVAL"
+    },
+    {
+      "id": "261.15.2",
+      "nombre": "2-CAMPO ACEVAL"
+    },
+    {
+      "id": "261.15.3",
+      "nombre": "3-FORTIN JOSE FALCON"
+    },
+    {
+      "id": "261.15.4",
+      "nombre": "4-GRAL. JOSE MARIA BRUGUEZ"
+    },
+    {
+      "id": "261.15.5",
+      "nombre": "5-NANAWA"
+    },
+    {
+      "id": "261.15.6",
+      "nombre": "6-NUEVA ASUNCION"
+    },
+    {
+      "id": "261.15.7",
+      "nombre": "7-PTO. PINASCO"
+    },
+    {
+      "id": "261.15.9",
+      "nombre": "9-TTE. IRALA FERNANDEZ"
+    },
+    {
+      "id": "261.15.11",
+      "nombre": "11-TTE. ESTEBAN MARTINEZ"
+    }
+  ],
+  "261.16": [
+    {
+      "id": "261.16.0",
+      "nombre": "0-FUERTE OLIMPO"
+    },
+    {
+      "id": "261.16.1",
+      "nombre": "1-PUERTO CASADO"
+    },
+    {
+      "id": "261.16.2",
+      "nombre": "2-CARMELO PERALTA"
+    },
+    {
+      "id": "261.16.3",
+      "nombre": "3-BAHIA NEGRA"
+    }
+  ],
+  "261.17": [
+    {
+      "id": "261.17.0",
+      "nombre": "0-FILADELFIA"
+    },
+    {
+      "id": "261.17.1",
+      "nombre": "1-LOMA PLATA"
+    },
+    {
+      "id": "261.17.3",
+      "nombre": "3-MARISCAL ESTIGARRIBIA"
+    },
+    {
+      "id": "261.17.4",
+      "nombre": "4-BOQUERON"
+    }
+  ],
+  "260.0": [
+    {
+      "id": "260.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "260.1": [
+    {
+      "id": "260.1.0",
+      "nombre": "0-CONCEPCION"
+    },
+    {
+      "id": "260.1.1",
+      "nombre": "1-BELEN"
+    },
+    {
+      "id": "260.1.2",
+      "nombre": "2-AZOTE’Y"
+    },
+    {
+      "id": "260.1.3",
+      "nombre": "3-HORQUETA"
+    },
+    {
+      "id": "260.1.4",
+      "nombre": "4-SGTO.FELIX LOPEZ"
+    },
+    {
+      "id": "260.1.5",
+      "nombre": "5-LORETO"
+    },
+    {
+      "id": "260.1.6",
+      "nombre": "6-SAN CARLOS DEL APA"
+    },
+    {
+      "id": "260.1.7",
+      "nombre": "7-SAN LAZARO"
+    },
+    {
+      "id": "260.1.8",
+      "nombre": "8-SAN ALFREDO"
+    },
+    {
+      "id": "260.1.9",
+      "nombre": "9-YBYYAU"
+    },
+    {
+      "id": "260.1.10",
+      "nombre": "10-PASO BARRETO"
+    },
+    {
+      "id": "260.1.11",
+      "nombre": "11-ARROYITO"
+    },
+    {
+      "id": "260.1.12",
+      "nombre": "12-PASO HORQUETA"
+    },
+    {
+      "id": "260.1.13",
+      "nombre": "13-ITACUA"
+    }
+  ],
+  "260.2": [
+    {
+      "id": "260.2.0",
+      "nombre": "0-SAN PEDRO DEL Y."
+    },
+    {
+      "id": "260.2.1",
+      "nombre": "1-25 DE DICIEMBRE"
+    },
+    {
+      "id": "260.2.3",
+      "nombre": "3-ANTEQUERA"
+    },
+    {
+      "id": "260.2.5",
+      "nombre": "5-CAPIIVARY"
+    },
+    {
+      "id": "260.2.7",
+      "nombre": "7-CHORE"
+    },
+    {
+      "id": "260.2.9",
+      "nombre": "9-GRAL.ELIZARDO AQUINO"
+    },
+    {
+      "id": "260.2.11",
+      "nombre": "11-GRAL. F. RESQUIN"
+    },
+    {
+      "id": "260.2.13",
+      "nombre": "13-GUAJAYVI"
+    },
+    {
+      "id": "260.2.15",
+      "nombre": "15-ITAC. DEL ROSARIO"
+    },
+    {
+      "id": "260.2.16",
+      "nombre": "16-LIBERACION"
+    },
+    {
+      "id": "260.2.17",
+      "nombre": "17-LIMA"
+    },
+    {
+      "id": "260.2.19",
+      "nombre": "19-NUEVA GERMANIA"
+    },
+    {
+      "id": "260.2.21",
+      "nombre": "21-SAN ESTANISLAO"
+    },
+    {
+      "id": "260.2.22",
+      "nombre": "22-SAN VICENTE PANCHOLO"
+    },
+    {
+      "id": "260.2.23",
+      "nombre": "23-SAN PABLO"
+    },
+    {
+      "id": "260.2.24",
+      "nombre": "24-STA.ROSA DEL AGUARAY"
+    },
+    {
+      "id": "260.2.25",
+      "nombre": "25-TACUATI"
+    },
+    {
+      "id": "260.2.27",
+      "nombre": "27-UNION"
+    },
+    {
+      "id": "260.2.29",
+      "nombre": "29-VILLA DEL ROSARIO"
+    },
+    {
+      "id": "260.2.31",
+      "nombre": "31-YATAITY DEL NORTE"
+    },
+    {
+      "id": "260.2.32",
+      "nombre": "32-YRYBUCUA"
+    },
+    {
+      "id": "260.2.33",
+      "nombre": "33-SAN JOSE DEL ROSARIO"
+    }
+  ],
+  "260.3": [
+    {
+      "id": "260.3.0",
+      "nombre": "0-CAACUPE"
+    },
+    {
+      "id": "260.3.1",
+      "nombre": "1-1RO. DE MARZO"
+    },
+    {
+      "id": "260.3.3",
+      "nombre": "3-ALTOS"
+    },
+    {
+      "id": "260.3.5",
+      "nombre": "5-ARROYOS Y ESTEROS"
+    },
+    {
+      "id": "260.3.7",
+      "nombre": "7-ATYRA"
+    },
+    {
+      "id": "260.3.9",
+      "nombre": "9-CARAGUATAY"
+    },
+    {
+      "id": "260.3.11",
+      "nombre": "11-EMBOSCADA"
+    },
+    {
+      "id": "260.3.13",
+      "nombre": "13-EUSEBIO AYALA"
+    },
+    {
+      "id": "260.3.15",
+      "nombre": "15-ISLA PUCU"
+    },
+    {
+      "id": "260.3.17",
+      "nombre": "17-ITAC.DE LA CORDILLERA"
+    },
+    {
+      "id": "260.3.19",
+      "nombre": "19-JUAN DE MENA"
+    },
+    {
+      "id": "260.3.21",
+      "nombre": "21-LOMA GRANDE"
+    },
+    {
+      "id": "260.3.23",
+      "nombre": "23-MBOCAYATY DEL YHAGUY"
+    },
+    {
+      "id": "260.3.25",
+      "nombre": "25-NUEVA COLOMBIA"
+    },
+    {
+      "id": "260.3.27",
+      "nombre": "27-PIRIBEBUY"
+    },
+    {
+      "id": "260.3.29",
+      "nombre": "29-SAN BERNARDINO"
+    },
+    {
+      "id": "260.3.31",
+      "nombre": "31-SAN JOSE OBRERO"
+    },
+    {
+      "id": "260.3.33",
+      "nombre": "33-SANTA ELENA"
+    },
+    {
+      "id": "260.3.35",
+      "nombre": "35-TOBATI"
+    },
+    {
+      "id": "260.3.37",
+      "nombre": "37-VALENZUELA"
+    }
+  ],
+  "260.4": [
+    {
+      "id": "260.4.0",
+      "nombre": "0-VILLARRICA"
+    },
+    {
+      "id": "260.4.1",
+      "nombre": "1-BORJA"
+    },
+    {
+      "id": "260.4.3",
+      "nombre": "3-CAP. M. JOSE TROCHE"
+    },
+    {
+      "id": "260.4.5",
+      "nombre": "5-CORONEL MARTINEZ"
+    },
+    {
+      "id": "260.4.7",
+      "nombre": "7-DR. BOTRELL"
+    },
+    {
+      "id": "260.4.9",
+      "nombre": "9-FELIX PEREZ CARDOZO"
+    },
+    {
+      "id": "260.4.11",
+      "nombre": "11-GRAL. E. A. GARAY"
+    },
+    {
+      "id": "260.4.13",
+      "nombre": "13-INDEPENDENCIA"
+    },
+    {
+      "id": "260.4.15",
+      "nombre": "15-ITAPE"
+    },
+    {
+      "id": "260.4.17",
+      "nombre": "17-ITURBE"
+    },
+    {
+      "id": "260.4.19",
+      "nombre": "19-JOSE A. FASSARDI"
+    },
+    {
+      "id": "260.4.21",
+      "nombre": "21-MBOCAYATY DEL GUAIRA"
+    },
+    {
+      "id": "260.4.23",
+      "nombre": "23-NATALICIO TALAVERA"
+    },
+    {
+      "id": "260.4.25",
+      "nombre": "25-ÑUMI"
+    },
+    {
+      "id": "260.4.27",
+      "nombre": "27-PASO YOBAI"
+    },
+    {
+      "id": "260.4.29",
+      "nombre": "29-SAN SALVADOR"
+    },
+    {
+      "id": "260.4.30",
+      "nombre": "30-TEBICUARY"
+    },
+    {
+      "id": "260.4.31",
+      "nombre": "31-YATAITY DEL GUAIRA"
+    }
+  ],
+  "260.5": [
+    {
+      "id": "260.5.0",
+      "nombre": "0-CORONEL OVIEDO"
+    },
+    {
+      "id": "260.5.1",
+      "nombre": "1-3 DE FEBRERO"
+    },
+    {
+      "id": "260.5.3",
+      "nombre": "3-CAAGUAZU"
+    },
+    {
+      "id": "260.5.5",
+      "nombre": "5-CARAYAO"
+    },
+    {
+      "id": "260.5.7",
+      "nombre": "7-DR. CECILIO BAEZ"
+    },
+    {
+      "id": "260.5.9",
+      "nombre": "9-DR.J. E.ESTIGARRIBIA"
+    },
+    {
+      "id": "260.5.11",
+      "nombre": "11-DR. JUAN M. FRUTOS"
+    },
+    {
+      "id": "260.5.13",
+      "nombre": "13-JOSE DOMINGO OCAMPOS"
+    },
+    {
+      "id": "260.5.15",
+      "nombre": "15-LA PASTORA"
+    },
+    {
+      "id": "260.5.17",
+      "nombre": "17-FRANCISCO S.LOPEZ"
+    },
+    {
+      "id": "260.5.19",
+      "nombre": "19-NUEVA LONDRES"
+    },
+    {
+      "id": "260.5.20",
+      "nombre": "20-NUEVA TOLEDO"
+    },
+    {
+      "id": "260.5.21",
+      "nombre": "21-R.I. 3 CORRALES"
+    },
+    {
+      "id": "260.5.23",
+      "nombre": "23-RAUL ARSENIO OVIEDO"
+    },
+    {
+      "id": "260.5.25",
+      "nombre": "25-REPATRIACION"
+    },
+    {
+      "id": "260.5.27",
+      "nombre": "27-SAN JOAQUIN"
+    },
+    {
+      "id": "260.5.29",
+      "nombre": "29-SAN J.DE LOS ARROYOS"
+    },
+    {
+      "id": "260.5.31",
+      "nombre": "31-STA.ROSA DEL MBUTUY"
+    },
+    {
+      "id": "260.5.33",
+      "nombre": "33-SIMON BOLIVAR"
+    },
+    {
+      "id": "260.5.34",
+      "nombre": "34-TEMBIAPORA"
+    },
+    {
+      "id": "260.5.35",
+      "nombre": "35-VAQUERIA"
+    },
+    {
+      "id": "260.5.37",
+      "nombre": "37-YHU"
+    }
+  ],
+  "260.6": [
+    {
+      "id": "260.6.0",
+      "nombre": "0-CAAZAPA"
+    },
+    {
+      "id": "260.6.1",
+      "nombre": "1-ABAI"
+    },
+    {
+      "id": "260.6.2",
+      "nombre": "2-3 DE MAYO"
+    },
+    {
+      "id": "260.6.3",
+      "nombre": "3-BUENA VISTA"
+    },
+    {
+      "id": "260.6.5",
+      "nombre": "5-DR. MOISES BERTONI"
+    },
+    {
+      "id": "260.6.7",
+      "nombre": "7-FULGENCIO YEGROS"
+    },
+    {
+      "id": "260.6.9",
+      "nombre": "9-GRAL.MORINIGO"
+    },
+    {
+      "id": "260.6.11",
+      "nombre": "11-MACIEL"
+    },
+    {
+      "id": "260.6.13",
+      "nombre": "13-SAN JUAN NEPOMUCENO"
+    },
+    {
+      "id": "260.6.15",
+      "nombre": "15-TAVAI"
+    },
+    {
+      "id": "260.6.17",
+      "nombre": "17-YUTY"
+    }
+  ],
+  "260.7": [
+    {
+      "id": "260.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "260.7.1",
+      "nombre": "1-ALTO VERA"
+    },
+    {
+      "id": "260.7.3",
+      "nombre": "3-BELLA VISTA"
+    },
+    {
+      "id": "260.7.5",
+      "nombre": "5-CAMBYRETA"
+    },
+    {
+      "id": "260.7.7",
+      "nombre": "7-CAPITAN MEZA"
+    },
+    {
+      "id": "260.7.9",
+      "nombre": "9-CAPITAN MIRANDA"
+    },
+    {
+      "id": "260.7.11",
+      "nombre": "11-CARLOS ANTONIO LOPEZ"
+    },
+    {
+      "id": "260.7.13",
+      "nombre": "13-CARMEN DEL PARANA"
+    },
+    {
+      "id": "260.7.15",
+      "nombre": "15-CORONEL BOGADO"
+    },
+    {
+      "id": "260.7.17",
+      "nombre": "17-EDELIRA"
+    },
+    {
+      "id": "260.7.19",
+      "nombre": "19-FRAM"
+    },
+    {
+      "id": "260.7.21",
+      "nombre": "21-GENERAL ARTIGAS"
+    },
+    {
+      "id": "260.7.23",
+      "nombre": "23-GENERAL DELGADO"
+    },
+    {
+      "id": "260.7.25",
+      "nombre": "25-HOHENAU"
+    },
+    {
+      "id": "260.7.27",
+      "nombre": "27-ITAPUA POTY"
+    },
+    {
+      "id": "260.7.29",
+      "nombre": "29-JESUS"
+    },
+    {
+      "id": "260.7.31",
+      "nombre": "31-JOSE LEANDRO OVIEDO"
+    },
+    {
+      "id": "260.7.33",
+      "nombre": "33-LA PAZ"
+    },
+    {
+      "id": "260.7.35",
+      "nombre": "35-MAYOR OTAÑO"
+    },
+    {
+      "id": "260.7.37",
+      "nombre": "37-NATALIO"
+    },
+    {
+      "id": "260.7.39",
+      "nombre": "39-NUEVA ALBORADA"
+    },
+    {
+      "id": "260.7.41",
+      "nombre": "41-OBLIGADO"
+    },
+    {
+      "id": "260.7.43",
+      "nombre": "43-PIRAPO"
+    },
+    {
+      "id": "260.7.45",
+      "nombre": "45-SAN COSME Y DAMIAN"
+    },
+    {
+      "id": "260.7.47",
+      "nombre": "47-SAN JUAN DEL PARANA"
+    },
+    {
+      "id": "260.7.49",
+      "nombre": "49-SAN PEDRO DEL PARANA"
+    },
+    {
+      "id": "260.7.51",
+      "nombre": "51-SAN RAFAEL DEL PARANA"
+    },
+    {
+      "id": "260.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    },
+    {
+      "id": "260.7.55",
+      "nombre": "55-TRINIDAD"
+    },
+    {
+      "id": "260.7.57",
+      "nombre": "57-YATYTAY"
+    }
+  ],
+  "260.8": [
+    {
+      "id": "260.8.0",
+      "nombre": "0-SAN JUAN BAUTISTA"
+    },
+    {
+      "id": "260.8.1",
+      "nombre": "1-AYOLAS"
+    },
+    {
+      "id": "260.8.3",
+      "nombre": "3-SAN IGNACIO"
+    },
+    {
+      "id": "260.8.5",
+      "nombre": "5-SAN MIGUEL"
+    },
+    {
+      "id": "260.8.7",
+      "nombre": "7-SAN PATRICIO"
+    },
+    {
+      "id": "260.8.9",
+      "nombre": "9-SANTA MARIA"
+    },
+    {
+      "id": "260.8.11",
+      "nombre": "11-SANTA ROSA"
+    },
+    {
+      "id": "260.8.13",
+      "nombre": "13-SANTIAGO"
+    },
+    {
+      "id": "260.8.15",
+      "nombre": "15-VILLA FLORIDA"
+    },
+    {
+      "id": "260.8.17",
+      "nombre": "17-YAVEVYRY"
+    }
+  ],
+  "260.9": [
+    {
+      "id": "260.9.0",
+      "nombre": "0-PARAGUARI"
+    },
+    {
+      "id": "260.9.1",
+      "nombre": "1-ACAHAY"
+    },
+    {
+      "id": "260.9.3",
+      "nombre": "3-CAAPUCU"
+    },
+    {
+      "id": "260.9.5",
+      "nombre": "5-CARAPEGUA"
+    },
+    {
+      "id": "260.9.7",
+      "nombre": "7-ESCOBAR"
+    },
+    {
+      "id": "260.9.9",
+      "nombre": "9-GRAL. B. CABALLERO"
+    },
+    {
+      "id": "260.9.11",
+      "nombre": "11-LA COLMENA"
+    },
+    {
+      "id": "260.9.12",
+      "nombre": "12-MARIA ANTONIA"
+    },
+    {
+      "id": "260.9.13",
+      "nombre": "13-MBUYAPEY"
+    },
+    {
+      "id": "260.9.15",
+      "nombre": "15-PIRAYU"
+    },
+    {
+      "id": "260.9.17",
+      "nombre": "17-QUIINDY"
+    },
+    {
+      "id": "260.9.19",
+      "nombre": "19-QUYQUYHO"
+    },
+    {
+      "id": "260.9.21",
+      "nombre": "21-SAN ROQUE GONZALEZ"
+    },
+    {
+      "id": "260.9.23",
+      "nombre": "23-SAPUCAI"
+    },
+    {
+      "id": "260.9.25",
+      "nombre": "25-TEBICUARYMI"
+    },
+    {
+      "id": "260.9.27",
+      "nombre": "27-YAGUARON"
+    },
+    {
+      "id": "260.9.29",
+      "nombre": "29-YBYCUI"
+    },
+    {
+      "id": "260.9.31",
+      "nombre": "31-YBYTYMI"
+    }
+  ],
+  "260.10": [
+    {
+      "id": "260.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    },
+    {
+      "id": "260.10.1",
+      "nombre": "1-DR. J. L. MALLORQUIN"
+    },
+    {
+      "id": "260.10.2",
+      "nombre": "2-DR. RAUL PEÑA"
+    },
+    {
+      "id": "260.10.3",
+      "nombre": "3-DOMINGO M. DE IRALA"
+    },
+    {
+      "id": "260.10.5",
+      "nombre": "5-HERNANDARIAS"
+    },
+    {
+      "id": "260.10.7",
+      "nombre": "7-IRUÑA"
+    },
+    {
+      "id": "260.10.9",
+      "nombre": "9-ITAKYRY"
+    },
+    {
+      "id": "260.10.11",
+      "nombre": "11-JUAN E. O’LEARY"
+    },
+    {
+      "id": "260.10.13",
+      "nombre": "13-LOS CEDRALES"
+    },
+    {
+      "id": "260.10.15",
+      "nombre": "15-MBARACAYU"
+    },
+    {
+      "id": "260.10.17",
+      "nombre": "17-MINGA GUAZU"
+    },
+    {
+      "id": "260.10.19",
+      "nombre": "19-MINGA PORA"
+    },
+    {
+      "id": "260.10.21",
+      "nombre": "21-NARANJAL"
+    },
+    {
+      "id": "260.10.23",
+      "nombre": "23-ÑACUNDAY"
+    },
+    {
+      "id": "260.10.25",
+      "nombre": "25-PRESIDENTE FRANCO"
+    },
+    {
+      "id": "260.10.27",
+      "nombre": "27-SAN ALBERTO"
+    },
+    {
+      "id": "260.10.29",
+      "nombre": "29-SAN CRISTOBAL"
+    },
+    {
+      "id": "260.10.30",
+      "nombre": "30-SANTA FE DEL PARANA"
+    },
+    {
+      "id": "260.10.31",
+      "nombre": "31-SANTA RITA"
+    },
+    {
+      "id": "260.10.33",
+      "nombre": "33-STA. ROSA DEL MONDAY"
+    },
+    {
+      "id": "260.10.34",
+      "nombre": "34-TAVAPY"
+    },
+    {
+      "id": "260.10.35",
+      "nombre": "35-YGUAZU"
+    }
+  ],
+  "260.11": [
+    {
+      "id": "260.11.0",
+      "nombre": "0-AREGUA"
+    },
+    {
+      "id": "260.11.1",
+      "nombre": "1-CAPIATA"
+    },
+    {
+      "id": "260.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "260.11.5",
+      "nombre": "5-GUARAMBARE"
+    },
+    {
+      "id": "260.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "260.11.9",
+      "nombre": "9-ITAUGUA"
+    },
+    {
+      "id": "260.11.11",
+      "nombre": "11-J. AUGUSTO SALDIVAR"
+    },
+    {
+      "id": "260.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "260.11.15",
+      "nombre": "15-LIMPIO"
+    },
+    {
+      "id": "260.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "260.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "260.11.21",
+      "nombre": "21-NUEVA ITALIA"
+    },
+    {
+      "id": "260.11.23",
+      "nombre": "23-ÑEMBY"
+    },
+    {
+      "id": "260.11.25",
+      "nombre": "25-SAN ANTONIO"
+    },
+    {
+      "id": "260.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "260.11.29",
+      "nombre": "29-VILLA ELISA"
+    },
+    {
+      "id": "260.11.31",
+      "nombre": "31-VILLETA"
+    },
+    {
+      "id": "260.11.33",
+      "nombre": "33-YPACARAI"
+    },
+    {
+      "id": "260.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "260.12": [
+    {
+      "id": "260.12.0",
+      "nombre": "0-PILAR"
+    },
+    {
+      "id": "260.12.1",
+      "nombre": "1-ALBERDI"
+    },
+    {
+      "id": "260.12.3",
+      "nombre": "3-CERRITO"
+    },
+    {
+      "id": "260.12.5",
+      "nombre": "5-DESMOCHADOS"
+    },
+    {
+      "id": "260.12.7",
+      "nombre": "7-GRAL. JOSE E. DIAZ"
+    },
+    {
+      "id": "260.12.9",
+      "nombre": "9-GUAZU CUA"
+    },
+    {
+      "id": "260.12.11",
+      "nombre": "11-HUMAITA"
+    },
+    {
+      "id": "260.12.13",
+      "nombre": "13-ISLA UMBU"
+    },
+    {
+      "id": "260.12.15",
+      "nombre": "15-LAURELES"
+    },
+    {
+      "id": "260.12.17",
+      "nombre": "17-MAYOR J. MARTINEZ"
+    },
+    {
+      "id": "260.12.19",
+      "nombre": "19-PASO DE PATRIA"
+    },
+    {
+      "id": "260.12.21",
+      "nombre": "21-SAN JUAN BAUTISTA"
+    },
+    {
+      "id": "260.12.23",
+      "nombre": "23-TACUARAS"
+    },
+    {
+      "id": "260.12.25",
+      "nombre": "25-VILLA FRANCA"
+    },
+    {
+      "id": "260.12.27",
+      "nombre": "27-VILLA OLIVA"
+    },
+    {
+      "id": "260.12.29",
+      "nombre": "29-VILLALBIN"
+    }
+  ],
+  "260.13": [
+    {
+      "id": "260.13.0",
+      "nombre": "0-PEDRO J. CABALLERO"
+    },
+    {
+      "id": "260.13.1",
+      "nombre": "1-BELLA VISTA"
+    },
+    {
+      "id": "260.13.3",
+      "nombre": "3-CAPITAN BADO"
+    },
+    {
+      "id": "260.13.4",
+      "nombre": "4-ZANJA PYTA"
+    },
+    {
+      "id": "260.13.5",
+      "nombre": "5-KARAPAI"
+    },
+    {
+      "id": "260.13.6",
+      "nombre": "6-CERRO CORA"
+    }
+  ],
+  "260.14": [
+    {
+      "id": "260.14.0",
+      "nombre": "0-SALTO DEL GUAIRA"
+    },
+    {
+      "id": "260.14.1",
+      "nombre": "1-CORPUS CHRISTI"
+    },
+    {
+      "id": "260.14.3",
+      "nombre": "3-FRANCISCO C. ALVAREZ"
+    },
+    {
+      "id": "260.14.5",
+      "nombre": "5-ITANARA"
+    },
+    {
+      "id": "260.14.7",
+      "nombre": "7-KATUETE"
+    },
+    {
+      "id": "260.14.9",
+      "nombre": "9-LA PALOMA"
+    },
+    {
+      "id": "260.14.11",
+      "nombre": "11-NUEVA ESPERANZA"
+    },
+    {
+      "id": "260.14.12",
+      "nombre": "12-MARACANA"
+    },
+    {
+      "id": "260.14.13",
+      "nombre": "13-SAN ISIDRO CURUGUATY"
+    },
+    {
+      "id": "260.14.14",
+      "nombre": "14-PUERTO ADELA"
+    },
+    {
+      "id": "260.14.15",
+      "nombre": "15-VILLA YGATIMI"
+    },
+    {
+      "id": "260.14.16",
+      "nombre": "16-YASY CAÑY"
+    },
+    {
+      "id": "260.14.17",
+      "nombre": "17-YPE JHU"
+    },
+    {
+      "id": "260.14.18",
+      "nombre": "18-YBYRAROVANA"
+    },
+    {
+      "id": "260.14.19",
+      "nombre": "19-YBY PYTA"
+    },
+    {
+      "id": "260.14.20",
+      "nombre": "20-LAUREL"
+    }
+  ],
+  "260.15": [
+    {
+      "id": "260.15.0",
+      "nombre": "0-VILLA HAYES"
+    },
+    {
+      "id": "260.15.1",
+      "nombre": "1-BENJAMIN ACEVAL"
+    },
+    {
+      "id": "260.15.2",
+      "nombre": "2-CAMPO ACEVAL"
+    },
+    {
+      "id": "260.15.3",
+      "nombre": "3-FORTIN JOSE FALCON"
+    },
+    {
+      "id": "260.15.4",
+      "nombre": "4-GRAL. JOSE M. BRUGUEZ"
+    },
+    {
+      "id": "260.15.5",
+      "nombre": "5-NANAWA"
+    },
+    {
+      "id": "260.15.6",
+      "nombre": "6-NUEVA ASUNCION"
+    },
+    {
+      "id": "260.15.7",
+      "nombre": "7-PTO. PINASCO"
+    },
+    {
+      "id": "260.15.9",
+      "nombre": "9-TTE. IRALA FERNANDEZ"
+    },
+    {
+      "id": "260.15.11",
+      "nombre": "11-FORTIN TENIENTE E. MARTINEZ"
+    }
+  ],
+  "260.16": [
+    {
+      "id": "260.16.0",
+      "nombre": "0-FUERTE OLIMPO"
+    },
+    {
+      "id": "260.16.1",
+      "nombre": "1-PUERTO CASADO"
+    },
+    {
+      "id": "260.16.2",
+      "nombre": "2-CARMELO PERALTA"
+    },
+    {
+      "id": "260.16.3",
+      "nombre": "3-BAHIA NEGRA"
+    }
+  ],
+  "260.17": [
+    {
+      "id": "260.17.0",
+      "nombre": "0-FILADELFIA"
+    },
+    {
+      "id": "260.17.1",
+      "nombre": "1-LOMA PLATA"
+    },
+    {
+      "id": "260.17.3",
+      "nombre": "3-MCAL. ESTIGARRIBIA"
+    },
+    {
+      "id": "260.17.4",
+      "nombre": "4-BOQUERON"
+    }
+  ],
+  "260.18": [
+    {
+      "id": "260.18.1",
+      "nombre": "1-ARGENTINA"
+    },
+    {
+      "id": "260.18.2",
+      "nombre": "2-EE. UU."
+    },
+    {
+      "id": "260.18.3",
+      "nombre": "3-ESPAÑA"
+    }
+  ],
+  "265.0": [
+    {
+      "id": "265.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "265.2": [
+    {
+      "id": "265.2.9",
+      "nombre": "9-GRAL. ELIZARDO AQUINO"
+    },
+    {
+      "id": "265.2.22",
+      "nombre": "22-SAN VICENTE PANCHOLO"
+    }
+  ],
+  "265.3": [
+    {
+      "id": "265.3.29",
+      "nombre": "29-SAN BERNARDINO"
+    }
+  ],
+  "265.5": [
+    {
+      "id": "265.5.3",
+      "nombre": "3-CAAGUAZU"
+    }
+  ],
+  "265.7": [
+    {
+      "id": "265.7.7",
+      "nombre": "7-CAPITAN MEZA"
+    },
+    {
+      "id": "265.7.17",
+      "nombre": "17-EDELIRA"
+    },
+    {
+      "id": "265.7.25",
+      "nombre": "25-HOHENAU"
+    },
+    {
+      "id": "265.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    }
+  ],
+  "265.8": [
+    {
+      "id": "265.8.1",
+      "nombre": "1-AYOLAS"
+    }
+  ],
+  "265.9": [
+    {
+      "id": "265.9.5",
+      "nombre": "5-CARAPEGUA"
+    }
+  ],
+  "265.10": [
+    {
+      "id": "265.10.17",
+      "nombre": "17-MINGA GUAZU"
+    },
+    {
+      "id": "265.10.23",
+      "nombre": "23-ÑACUNDAY"
+    },
+    {
+      "id": "265.10.29",
+      "nombre": "29-SAN CRISTOBAL"
+    },
+    {
+      "id": "265.10.30",
+      "nombre": "30-SANTA FE DEL PARANA"
+    }
+  ],
+  "265.11": [
+    {
+      "id": "265.11.1",
+      "nombre": "1-CAPIATA"
+    },
+    {
+      "id": "265.11.25",
+      "nombre": "25-SAN ANTONIO"
+    },
+    {
+      "id": "265.11.31",
+      "nombre": "31-VILLETA"
+    },
+    {
+      "id": "265.11.33",
+      "nombre": "33-YPACARAI"
+    }
+  ],
+  "265.12": [
+    {
+      "id": "265.12.3",
+      "nombre": "3-CERRITO"
+    },
+    {
+      "id": "265.12.17",
+      "nombre": "17-MAYOR J. MARTINEZ"
+    }
+  ],
+  "265.13": [
+    {
+      "id": "265.13.0",
+      "nombre": "0-PEDRO J. CABALLERO"
+    }
+  ],
+  "265.14": [
+    {
+      "id": "265.14.3",
+      "nombre": "3-FRANCISCO CABALLERO ALVAREZ"
+    },
+    {
+      "id": "265.14.7",
+      "nombre": "7-KATUETE"
+    }
+  ],
+  "265.15": [
+    {
+      "id": "265.15.0",
+      "nombre": "0-VILLA HAYES"
+    },
+    {
+      "id": "265.15.5",
+      "nombre": "5-NANAWA"
+    },
+    {
+      "id": "265.15.9",
+      "nombre": "9-TTE. IRALA FERNANDEZ"
+    }
+  ],
+  "265.16": [
+    {
+      "id": "265.16.0",
+      "nombre": "0-FUERTE OLIMPO"
+    }
+  ],
+  "265.17": [
+    {
+      "id": "265.17.1",
+      "nombre": "1-LOMA PLATA"
+    },
+    {
+      "id": "265.17.3",
+      "nombre": "3-MCAL. ESTIGARRIBIA"
+    }
+  ],
+  "262.0": [
+    {
+      "id": "262.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "262.1": [
+    {
+      "id": "262.1.0",
+      "nombre": "0-CONCEPCION"
+    }
+  ],
+  "262.2": [
+    {
+      "id": "262.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    }
+  ],
+  "262.3": [
+    {
+      "id": "262.3.27",
+      "nombre": "27-PIRIBEBUY"
+    }
+  ],
+  "262.4": [
+    {
+      "id": "262.4.0",
+      "nombre": "0-VILLARRICA"
+    }
+  ],
+  "262.5": [
+    {
+      "id": "262.5.0",
+      "nombre": "0-CORONEL OVIEDO"
+    },
+    {
+      "id": "262.5.3",
+      "nombre": "3-CAAGUAZU"
+    }
+  ],
+  "262.7": [
+    {
+      "id": "262.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "262.7.17",
+      "nombre": "17-EDELIRA"
+    }
+  ],
+  "262.8": [
+    {
+      "id": "262.8.0",
+      "nombre": "0-SAN JUAN BAUTISTA"
+    },
+    {
+      "id": "262.8.11",
+      "nombre": "11-SANTA ROSA"
+    }
+  ],
+  "262.9": [
+    {
+      "id": "262.9.5",
+      "nombre": "5-CARAPEGUA"
+    },
+    {
+      "id": "262.9.12",
+      "nombre": "12-MARIA ANTONIA"
+    },
+    {
+      "id": "262.9.21",
+      "nombre": "21-SAN ROQUE GONZALEZ"
+    }
+  ],
+  "262.10": [
+    {
+      "id": "262.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    },
+    {
+      "id": "262.10.5",
+      "nombre": "5-HERNANDARIAS"
+    },
+    {
+      "id": "262.10.17",
+      "nombre": "17-MINGA GUAZU"
+    },
+    {
+      "id": "262.10.19",
+      "nombre": "19-MINGA PORA"
+    },
+    {
+      "id": "262.10.25",
+      "nombre": "25-PRESIDENTE FRANCO"
+    }
+  ],
+  "262.11": [
+    {
+      "id": "262.11.0",
+      "nombre": "0-AREGUA"
+    },
+    {
+      "id": "262.11.1",
+      "nombre": "1-CAPIATA"
+    },
+    {
+      "id": "262.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "262.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "262.11.11",
+      "nombre": "11-J. AUGUSTO SALDIVAR"
+    },
+    {
+      "id": "262.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "262.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "262.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "262.11.29",
+      "nombre": "29-VILLA ELISA"
+    },
+    {
+      "id": "262.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "262.12": [
+    {
+      "id": "262.12.0",
+      "nombre": "0-PILAR"
+    }
+  ],
+  "262.13": [
+    {
+      "id": "262.13.0",
+      "nombre": "0-PEDRO J. CABALLERO"
+    }
+  ],
+  "262.15": [
+    {
+      "id": "262.15.0",
+      "nombre": "0-VILLA HAYES"
+    }
+  ],
+  "262.16": [
+    {
+      "id": "262.16.1",
+      "nombre": "1-PUERTO CASADO"
+    }
+  ],
+  "262.17": [
+    {
+      "id": "262.17.3",
+      "nombre": "3-MCAL. ESTIGARRIBIA"
+    }
+  ],
+  "262.18": [
+    {
+      "id": "262.18.1",
+      "nombre": "1-ARGENTINA - BUENOS AIRES"
+    },
+    {
+      "id": "262.18.2",
+      "nombre": "2-ARGENTINA- PROVINCIA DE BS AS"
+    }
+  ],
+  "263.0": [
+    {
+      "id": "263.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "263.1": [
+    {
+      "id": "263.1.0",
+      "nombre": "0-CONCEPCION"
+    }
+  ],
+  "263.2": [
+    {
+      "id": "263.2.11",
+      "nombre": "11-GRAL. F. RESQUIN"
+    },
+    {
+      "id": "263.2.16",
+      "nombre": "16-LIBERACION"
+    },
+    {
+      "id": "263.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    },
+    {
+      "id": "263.2.25",
+      "nombre": "25-TACUATI"
+    }
+  ],
+  "263.3": [
+    {
+      "id": "263.3.27",
+      "nombre": "27-PIRIBEBUY"
+    }
+  ],
+  "263.4": [
+    {
+      "id": "263.4.31",
+      "nombre": "31-YATAITY DEL GUAIRA"
+    }
+  ],
+  "263.11": [
+    {
+      "id": "263.11.0",
+      "nombre": "0-AREGUA"
+    },
+    {
+      "id": "263.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "263.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "263.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "263.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "263.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "263.11.29",
+      "nombre": "29-VILLA ELISA"
+    }
+  ],
+  "263.13": [
+    {
+      "id": "263.13.0",
+      "nombre": "0-PEDRO J. CABALLERO"
+    }
+  ],
+  "267.0": [
+    {
+      "id": "267.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "267.1": [
+    {
+      "id": "267.1.0",
+      "nombre": "0-CONCEPCION"
+    },
+    {
+      "id": "267.1.3",
+      "nombre": "3-HORQUETA"
+    },
+    {
+      "id": "267.1.11",
+      "nombre": "11-ARROYITO"
+    }
+  ],
+  "267.2": [
+    {
+      "id": "267.2.0",
+      "nombre": "0-SAN PEDRO DEL YCUAMANDYYU"
+    },
+    {
+      "id": "267.2.5",
+      "nombre": "5-CAPIIVARY"
+    },
+    {
+      "id": "267.2.19",
+      "nombre": "19-NUEVA GERMANIA"
+    },
+    {
+      "id": "267.2.23",
+      "nombre": "23-SAN PABLO"
+    },
+    {
+      "id": "267.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    },
+    {
+      "id": "267.2.25",
+      "nombre": "25-TACUATI"
+    }
+  ],
+  "267.3": [
+    {
+      "id": "267.3.0",
+      "nombre": "0-CAACUPE"
+    },
+    {
+      "id": "267.3.35",
+      "nombre": "35-TOBATI"
+    }
+  ],
+  "267.4": [
+    {
+      "id": "267.4.0",
+      "nombre": "0-VILLARRICA"
+    },
+    {
+      "id": "267.4.13",
+      "nombre": "13-INDEPENDENCIA"
+    },
+    {
+      "id": "267.4.27",
+      "nombre": "27-PASO YOBAI"
+    }
+  ],
+  "267.5": [
+    {
+      "id": "267.5.0",
+      "nombre": "0-CORONEL OVIEDO"
+    },
+    {
+      "id": "267.5.3",
+      "nombre": "3-CAAGUAZU"
+    },
+    {
+      "id": "267.5.9",
+      "nombre": "9-DR.J. E. ESTIGARRIBIA"
+    },
+    {
+      "id": "267.5.11",
+      "nombre": "11-DR. JUAN M. FRUTOS"
+    },
+    {
+      "id": "267.5.13",
+      "nombre": "13-JOSE DOMINGO OCAMPOS"
+    }
+  ],
+  "267.6": [
+    {
+      "id": "267.6.1",
+      "nombre": "1-ABAI"
+    },
+    {
+      "id": "267.6.11",
+      "nombre": "11-MACIEL"
+    },
+    {
+      "id": "267.6.15",
+      "nombre": "15-TAVAI"
+    }
+  ],
+  "267.7": [
+    {
+      "id": "267.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "267.7.5",
+      "nombre": "5-CAMBYRETA"
+    },
+    {
+      "id": "267.7.7",
+      "nombre": "7-CAPITAN MEZA"
+    },
+    {
+      "id": "267.7.9",
+      "nombre": "9-CAPITAN MIRANDA"
+    },
+    {
+      "id": "267.7.13",
+      "nombre": "13-CARMEN DEL PARANA"
+    },
+    {
+      "id": "267.7.19",
+      "nombre": "19-FRAM"
+    },
+    {
+      "id": "267.7.25",
+      "nombre": "25-HOHENAU"
+    },
+    {
+      "id": "267.7.29",
+      "nombre": "29-JESUS"
+    },
+    {
+      "id": "267.7.35",
+      "nombre": "35-MAYOR OTAÑO"
+    },
+    {
+      "id": "267.7.37",
+      "nombre": "37-NATALIO"
+    },
+    {
+      "id": "267.7.39",
+      "nombre": "39-NUEVA ALBORADA"
+    },
+    {
+      "id": "267.7.47",
+      "nombre": "47-SAN JUAN DEL PARANA"
+    },
+    {
+      "id": "267.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    }
+  ],
+  "267.8": [
+    {
+      "id": "267.8.0",
+      "nombre": "0-SAN JUAN BAUTISTA"
+    },
+    {
+      "id": "267.8.1",
+      "nombre": "1-AYOLAS"
+    },
+    {
+      "id": "267.8.5",
+      "nombre": "5-SAN MIGUEL"
+    },
+    {
+      "id": "267.8.7",
+      "nombre": "7-SAN PATRICIO"
+    },
+    {
+      "id": "267.8.11",
+      "nombre": "11-SANTA ROSA"
+    },
+    {
+      "id": "267.8.13",
+      "nombre": "13-SANTIAGO"
+    }
+  ],
+  "267.9": [
+    {
+      "id": "267.9.0",
+      "nombre": "0-PARAGUARI"
+    },
+    {
+      "id": "267.9.5",
+      "nombre": "5-CARAPEGUA"
+    },
+    {
+      "id": "267.9.11",
+      "nombre": "11-LA COLMENA"
+    },
+    {
+      "id": "267.9.21",
+      "nombre": "21-SAN ROQUE GONZALEZ"
+    },
+    {
+      "id": "267.9.27",
+      "nombre": "27-YAGUARON"
+    },
+    {
+      "id": "267.9.29",
+      "nombre": "29-YBYCUI"
+    }
+  ],
+  "267.10": [
+    {
+      "id": "267.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    },
+    {
+      "id": "267.10.5",
+      "nombre": "5-HERNANDARIAS"
+    },
+    {
+      "id": "267.10.9",
+      "nombre": "9-ITAKYRY"
+    },
+    {
+      "id": "267.10.17",
+      "nombre": "17-MINGA GUAZU"
+    },
+    {
+      "id": "267.10.25",
+      "nombre": "25-PRESIDENTE FRANCO"
+    }
+  ],
+  "267.11": [
+    {
+      "id": "267.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "267.11.5",
+      "nombre": "5-GUARAMBARE"
+    },
+    {
+      "id": "267.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "267.11.9",
+      "nombre": "9-ITAUGUA"
+    },
+    {
+      "id": "267.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "267.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "267.11.21",
+      "nombre": "21-NUEVA ITALIA"
+    },
+    {
+      "id": "267.11.23",
+      "nombre": "23-ÑEMBY"
+    },
+    {
+      "id": "267.11.25",
+      "nombre": "25-SAN ANTONIO"
+    },
+    {
+      "id": "267.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "267.11.29",
+      "nombre": "29-VILLA ELISA"
+    },
+    {
+      "id": "267.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "267.12": [
+    {
+      "id": "267.12.0",
+      "nombre": "0-PILAR"
+    },
+    {
+      "id": "267.12.1",
+      "nombre": "1-ALBERDI"
+    },
+    {
+      "id": "267.12.3",
+      "nombre": "3-CERRITO"
+    },
+    {
+      "id": "267.12.5",
+      "nombre": "5-DESMOCHADOS"
+    },
+    {
+      "id": "267.12.7",
+      "nombre": "7-GRAL. JOSE E. DIAZ"
+    },
+    {
+      "id": "267.12.11",
+      "nombre": "11-HUMAITA"
+    },
+    {
+      "id": "267.12.25",
+      "nombre": "25-VILLA FRANCA"
+    },
+    {
+      "id": "267.12.29",
+      "nombre": "29-VILLALBIN"
+    }
+  ],
+  "267.13": [
+    {
+      "id": "267.13.0",
+      "nombre": "0-PEDRO J. CABALLERO"
+    },
+    {
+      "id": "267.13.1",
+      "nombre": "1-BELLA VISTA"
+    },
+    {
+      "id": "267.13.3",
+      "nombre": "3-CAPITAN BADO"
+    },
+    {
+      "id": "267.13.4",
+      "nombre": "4-ZANJA PYTA"
+    },
+    {
+      "id": "267.13.6",
+      "nombre": "6-CERRO CORA"
+    }
+  ],
+  "267.14": [
+    {
+      "id": "267.14.0",
+      "nombre": "0-SALTO DEL GUAIRA"
+    },
+    {
+      "id": "267.14.13",
+      "nombre": "13-SAN ISIDRO CURUGUATY"
+    }
+  ],
+  "267.15": [
+    {
+      "id": "267.15.0",
+      "nombre": "0-VILLA HAYES"
+    },
+    {
+      "id": "267.15.1",
+      "nombre": "1-BENJAMIN ACEVAL"
+    },
+    {
+      "id": "267.15.2",
+      "nombre": "2-CAMPO ACEVAL"
+    },
+    {
+      "id": "267.15.9",
+      "nombre": "9-TTE. IRALA FERNANDEZ"
+    }
+  ],
+  "267.16": [
+    {
+      "id": "267.16.0",
+      "nombre": "0-FUERTE OLIMPO"
+    },
+    {
+      "id": "267.16.1",
+      "nombre": "1-PUERTO CASADO"
+    }
+  ],
+  "267.17": [
+    {
+      "id": "267.17.0",
+      "nombre": "0-FILADELFIA"
+    },
+    {
+      "id": "267.17.1",
+      "nombre": "1-LOMA PLATA"
+    },
+    {
+      "id": "267.17.3",
+      "nombre": "3-MCAL. ESTIGARRIBIA"
+    },
+    {
+      "id": "267.17.4",
+      "nombre": "4-BOQUERON"
+    }
+  ],
+  "293.0": [
+    {
+      "id": "293.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "293.1": [
+    {
+      "id": "293.1.0",
+      "nombre": "0-CONCEPCION"
+    },
+    {
+      "id": "293.1.1",
+      "nombre": "1-BELEN"
+    },
+    {
+      "id": "293.1.3",
+      "nombre": "3-HORQUETA"
+    },
+    {
+      "id": "293.1.9",
+      "nombre": "9-YBY YA’U"
+    },
+    {
+      "id": "293.1.10",
+      "nombre": "10-PASO BARRETO"
+    },
+    {
+      "id": "293.1.11",
+      "nombre": "11-ARROYITO"
+    }
+  ],
+  "293.2": [
+    {
+      "id": "293.2.0",
+      "nombre": "0-SAN PEDRO DEL YCUAMANDYYU"
+    },
+    {
+      "id": "293.2.1",
+      "nombre": "1-25 DE DICIEMBRE"
+    },
+    {
+      "id": "293.2.5",
+      "nombre": "5-CAPIIVARY"
+    },
+    {
+      "id": "293.2.7",
+      "nombre": "7-CHORE"
+    },
+    {
+      "id": "293.2.9",
+      "nombre": "9-GRAL. ELIZARDO AQUINO"
+    },
+    {
+      "id": "293.2.11",
+      "nombre": "11-GRAL. F. RESQUIN"
+    },
+    {
+      "id": "293.2.13",
+      "nombre": "13-GUAJAYVI"
+    },
+    {
+      "id": "293.2.16",
+      "nombre": "16-LIBERACION"
+    },
+    {
+      "id": "293.2.17",
+      "nombre": "17-LIMA"
+    },
+    {
+      "id": "293.2.19",
+      "nombre": "19-NUEVA GERMANIA"
+    },
+    {
+      "id": "293.2.21",
+      "nombre": "21-SAN ESTANISLAO"
+    },
+    {
+      "id": "293.2.22",
+      "nombre": "22-SAN VICENTE PANCHOLO"
+    },
+    {
+      "id": "293.2.23",
+      "nombre": "23-SAN PABLO"
+    },
+    {
+      "id": "293.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    },
+    {
+      "id": "293.2.29",
+      "nombre": "29-VILLA DEL ROSARIO"
+    },
+    {
+      "id": "293.2.31",
+      "nombre": "31-YATAITY DEL NORTE"
+    },
+    {
+      "id": "293.2.32",
+      "nombre": "32-YRYBUCUA"
+    }
+  ],
+  "293.3": [
+    {
+      "id": "293.3.0",
+      "nombre": "0-CAACUPE"
+    },
+    {
+      "id": "293.3.1",
+      "nombre": "1-1RO. DE MARZO"
+    },
+    {
+      "id": "293.3.9",
+      "nombre": "9-CARAGUATAY"
+    },
+    {
+      "id": "293.3.13",
+      "nombre": "13-EUSEBIO AYALA"
+    },
+    {
+      "id": "293.3.17",
+      "nombre": "17-ITACURUBI DE LA CORDILLERA"
+    },
+    {
+      "id": "293.3.25",
+      "nombre": "25-NUEVA COLOMBIA"
+    },
+    {
+      "id": "293.3.29",
+      "nombre": "29-SAN BERNARDINO"
+    },
+    {
+      "id": "293.3.35",
+      "nombre": "35-TOBATI"
+    }
+  ],
+  "293.4": [
+    {
+      "id": "293.4.0",
+      "nombre": "0-VILLARRICA"
+    },
+    {
+      "id": "293.4.1",
+      "nombre": "1-BORJA"
+    },
+    {
+      "id": "293.4.3",
+      "nombre": "3-CAP. MAURICIO JOSE TROCHE"
+    },
+    {
+      "id": "293.4.5",
+      "nombre": "5-CORONEL MARTINEZ"
+    },
+    {
+      "id": "293.4.7",
+      "nombre": "7-DR. BOTRELL"
+    },
+    {
+      "id": "293.4.9",
+      "nombre": "9-FELIX PEREZ CARDOZO"
+    },
+    {
+      "id": "293.4.11",
+      "nombre": "11-GRAL. E. A. GARAY"
+    },
+    {
+      "id": "293.4.13",
+      "nombre": "13-INDEPENDENCIA"
+    },
+    {
+      "id": "293.4.15",
+      "nombre": "15-ITAPE"
+    },
+    {
+      "id": "293.4.17",
+      "nombre": "17-ITURBE"
+    },
+    {
+      "id": "293.4.19",
+      "nombre": "19-JOSE A. FASSARDI"
+    },
+    {
+      "id": "293.4.21",
+      "nombre": "21-MBOCAYATY DEL GUAIRA"
+    },
+    {
+      "id": "293.4.27",
+      "nombre": "27-PASO YOBAI"
+    },
+    {
+      "id": "293.4.29",
+      "nombre": "29-SAN SALVADOR"
+    },
+    {
+      "id": "293.4.30",
+      "nombre": "30-TEBICUARY"
+    },
+    {
+      "id": "293.4.31",
+      "nombre": "31-YATAITY DEL GUAIRA"
+    }
+  ],
+  "293.5": [
+    {
+      "id": "293.5.0",
+      "nombre": "0-CORONEL OVIEDO"
+    },
+    {
+      "id": "293.5.1",
+      "nombre": "1-3 DE FEBRERO"
+    },
+    {
+      "id": "293.5.3",
+      "nombre": "3-CAAGUAZU"
+    },
+    {
+      "id": "293.5.5",
+      "nombre": "5-CARAYAO"
+    },
+    {
+      "id": "293.5.7",
+      "nombre": "7-DR. CECILIO BAEZ"
+    },
+    {
+      "id": "293.5.9",
+      "nombre": "9-DR.J. E. ESTIGARRIBIA"
+    },
+    {
+      "id": "293.5.11",
+      "nombre": "11-DR. JUAN M. FRUTOS"
+    },
+    {
+      "id": "293.5.17",
+      "nombre": "17-FRANCISCO SOLANO LOPEZ"
+    },
+    {
+      "id": "293.5.20",
+      "nombre": "20-NUEVA TOLEDO"
+    },
+    {
+      "id": "293.5.23",
+      "nombre": "23-RAUL ARSENIO OVIEDO"
+    },
+    {
+      "id": "293.5.25",
+      "nombre": "25-REPATRIACION"
+    },
+    {
+      "id": "293.5.27",
+      "nombre": "27-SAN JOAQUIN"
+    },
+    {
+      "id": "293.5.35",
+      "nombre": "35-VAQUERIA"
+    },
+    {
+      "id": "293.5.37",
+      "nombre": "37-YHU"
+    }
+  ],
+  "293.6": [
+    {
+      "id": "293.6.0",
+      "nombre": "0-CAAZAPA"
+    },
+    {
+      "id": "293.6.1",
+      "nombre": "1-ABAI"
+    },
+    {
+      "id": "293.6.2",
+      "nombre": "2-3 DE MAYO"
+    },
+    {
+      "id": "293.6.3",
+      "nombre": "3-BUENA VISTA"
+    },
+    {
+      "id": "293.6.5",
+      "nombre": "5-DR. MOISES BERTONI"
+    },
+    {
+      "id": "293.6.7",
+      "nombre": "7-FULGENCIO YEGROS"
+    },
+    {
+      "id": "293.6.9",
+      "nombre": "9-GRAL. MORINIGO"
+    },
+    {
+      "id": "293.6.11",
+      "nombre": "11-MACIEL"
+    },
+    {
+      "id": "293.6.13",
+      "nombre": "13-SAN JUAN NEPOMUCENO"
+    },
+    {
+      "id": "293.6.15",
+      "nombre": "15-TAVAI"
+    },
+    {
+      "id": "293.6.17",
+      "nombre": "17-YUTY"
+    }
+  ],
+  "293.7": [
+    {
+      "id": "293.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "293.7.1",
+      "nombre": "1-ALTO VERA"
+    },
+    {
+      "id": "293.7.3",
+      "nombre": "3-BELLA VISTA"
+    },
+    {
+      "id": "293.7.5",
+      "nombre": "5-CAMBYRETA"
+    },
+    {
+      "id": "293.7.7",
+      "nombre": "7-CAPITAN MEZA"
+    },
+    {
+      "id": "293.7.11",
+      "nombre": "11-CARLOS ANTONIO LOPEZ"
+    },
+    {
+      "id": "293.7.13",
+      "nombre": "13-CARMEN DEL PARANA"
+    },
+    {
+      "id": "293.7.17",
+      "nombre": "17-EDELIRA"
+    },
+    {
+      "id": "293.7.21",
+      "nombre": "21-GENERAL ARTIGAS"
+    },
+    {
+      "id": "293.7.35",
+      "nombre": "35-MAYOR OTAÑO"
+    },
+    {
+      "id": "293.7.37",
+      "nombre": "37-NATALIO"
+    },
+    {
+      "id": "293.7.43",
+      "nombre": "43-PIRAPO"
+    },
+    {
+      "id": "293.7.45",
+      "nombre": "45-SAN COSME Y DAMIAN"
+    },
+    {
+      "id": "293.7.49",
+      "nombre": "49-SAN PEDRO DEL PARANA"
+    },
+    {
+      "id": "293.7.51",
+      "nombre": "51-SAN RAFAEL DEL PARANA"
+    },
+    {
+      "id": "293.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    },
+    {
+      "id": "293.7.55",
+      "nombre": "55-TRINIDAD"
+    },
+    {
+      "id": "293.7.57",
+      "nombre": "57-YATYTAY"
+    }
+  ],
+  "293.8": [
+    {
+      "id": "293.8.0",
+      "nombre": "0-SAN JUAN BAUTISTA"
+    },
+    {
+      "id": "293.8.1",
+      "nombre": "1-AYOLAS"
+    },
+    {
+      "id": "293.8.3",
+      "nombre": "3-SAN IGNACIO"
+    },
+    {
+      "id": "293.8.7",
+      "nombre": "7-SAN PATRICIO"
+    },
+    {
+      "id": "293.8.11",
+      "nombre": "11-SANTA ROSA"
+    },
+    {
+      "id": "293.8.15",
+      "nombre": "15-VILLA FLORIDA"
+    }
+  ],
+  "293.9": [
+    {
+      "id": "293.9.0",
+      "nombre": "0-PARAGUARI"
+    },
+    {
+      "id": "293.9.1",
+      "nombre": "1-ACAHAY"
+    },
+    {
+      "id": "293.9.5",
+      "nombre": "5-CARAPEGUA"
+    },
+    {
+      "id": "293.9.9",
+      "nombre": "9-GRAL. BERNARDINO CABALLERO"
+    },
+    {
+      "id": "293.9.11",
+      "nombre": "11-LA COLMENA"
+    },
+    {
+      "id": "293.9.15",
+      "nombre": "15-PIRAYU"
+    },
+    {
+      "id": "293.9.21",
+      "nombre": "21-SAN ROQUE GONZALEZ"
+    },
+    {
+      "id": "293.9.25",
+      "nombre": "25-TEBICUARYMI"
+    },
+    {
+      "id": "293.9.27",
+      "nombre": "27-YAGUARON"
+    },
+    {
+      "id": "293.9.29",
+      "nombre": "29-YBYCUI"
+    }
+  ],
+  "293.10": [
+    {
+      "id": "293.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    },
+    {
+      "id": "293.10.1",
+      "nombre": "1-DR. J. L. MALLORQUIN"
+    },
+    {
+      "id": "293.10.2",
+      "nombre": "2-DR. RAUL PEÑA"
+    },
+    {
+      "id": "293.10.5",
+      "nombre": "5-HERNANDARIAS"
+    },
+    {
+      "id": "293.10.7",
+      "nombre": "7-IRUÑA"
+    },
+    {
+      "id": "293.10.9",
+      "nombre": "9-ITAKYRY"
+    },
+    {
+      "id": "293.10.11",
+      "nombre": "11-JUAN E. O’LEARY"
+    },
+    {
+      "id": "293.10.13",
+      "nombre": "13-LOS CEDRALES"
+    },
+    {
+      "id": "293.10.17",
+      "nombre": "17-MINGA GUAZU"
+    },
+    {
+      "id": "293.10.19",
+      "nombre": "19-MINGA PORA"
+    },
+    {
+      "id": "293.10.21",
+      "nombre": "21-NARANJAL"
+    },
+    {
+      "id": "293.10.23",
+      "nombre": "23-ÑACUNDAY"
+    },
+    {
+      "id": "293.10.25",
+      "nombre": "25-PRESIDENTE FRANCO"
+    },
+    {
+      "id": "293.10.29",
+      "nombre": "29-SAN CRISTOBAL"
+    },
+    {
+      "id": "293.10.30",
+      "nombre": "30-SANTA FE DEL PARANA"
+    },
+    {
+      "id": "293.10.31",
+      "nombre": "31-SANTA RITA"
+    },
+    {
+      "id": "293.10.33",
+      "nombre": "33-SANTA ROSA DEL MONDAY"
+    },
+    {
+      "id": "293.10.34",
+      "nombre": "34-TAVAPY"
+    },
+    {
+      "id": "293.10.35",
+      "nombre": "35-YGUAZU"
+    }
+  ],
+  "293.11": [
+    {
+      "id": "293.11.0",
+      "nombre": "0-AREGUA"
+    },
+    {
+      "id": "293.11.1",
+      "nombre": "1-CAPIATA"
+    },
+    {
+      "id": "293.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "293.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "293.11.9",
+      "nombre": "9-ITAUGUA"
+    },
+    {
+      "id": "293.11.11",
+      "nombre": "11-J. AUGUSTO SALDIVAR"
+    },
+    {
+      "id": "293.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "293.11.15",
+      "nombre": "15-LIMPIO"
+    },
+    {
+      "id": "293.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "293.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "293.11.21",
+      "nombre": "21-NUEVA ITALIA"
+    },
+    {
+      "id": "293.11.23",
+      "nombre": "23-ÑEMBY"
+    },
+    {
+      "id": "293.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "293.11.29",
+      "nombre": "29-VILLA ELISA"
+    },
+    {
+      "id": "293.11.31",
+      "nombre": "31-VILLETA"
+    }
+  ],
+  "293.12": [
+    {
+      "id": "293.12.0",
+      "nombre": "0-PILAR"
+    },
+    {
+      "id": "293.12.3",
+      "nombre": "3-CERRITO"
+    }
+  ],
+  "293.13": [
+    {
+      "id": "293.13.0",
+      "nombre": "0-PEDRO J. CABALLERO"
+    }
+  ],
+  "293.14": [
+    {
+      "id": "293.14.0",
+      "nombre": "0-SALTO DEL GUAIRA"
+    },
+    {
+      "id": "293.14.1",
+      "nombre": "1-CORPUS CHRISTI"
+    },
+    {
+      "id": "293.14.3",
+      "nombre": "3-FRANCISCO CABALLERO ALVAREZ"
+    },
+    {
+      "id": "293.14.5",
+      "nombre": "5-ITANARA"
+    },
+    {
+      "id": "293.14.7",
+      "nombre": "7-KATUETE"
+    },
+    {
+      "id": "293.14.11",
+      "nombre": "11-NUEVA ESPERANZA"
+    },
+    {
+      "id": "293.14.12",
+      "nombre": "12-MARACANA"
+    },
+    {
+      "id": "293.14.13",
+      "nombre": "13-SAN ISIDRO CURUGUATY"
+    },
+    {
+      "id": "293.14.15",
+      "nombre": "15-VILLA YGATIMI"
+    },
+    {
+      "id": "293.14.16",
+      "nombre": "16-YASY CAÑY"
+    },
+    {
+      "id": "293.14.18",
+      "nombre": "18-YBYRAROVANA"
+    },
+    {
+      "id": "293.14.19",
+      "nombre": "19-YBY PYTA"
+    },
+    {
+      "id": "293.14.20",
+      "nombre": "20-LAUREL"
+    }
+  ],
+  "293.15": [
+    {
+      "id": "293.15.0",
+      "nombre": "0-VILLA HAYES"
+    },
+    {
+      "id": "293.15.1",
+      "nombre": "1-BENJAMIN ACEVAL"
+    },
+    {
+      "id": "293.15.2",
+      "nombre": "2-CAMPO ACEVAL"
+    }
+  ],
+  "293.16": [
+    {
+      "id": "293.16.1",
+      "nombre": "1-PUERTO CASADO"
+    }
+  ],
+  "293.17": [
+    {
+      "id": "293.17.3",
+      "nombre": "3-MCAL. ESTIGARRIBIA"
+    },
+    {
+      "id": "293.17.4",
+      "nombre": "4-BOQUERON"
+    }
+  ],
+  "269.0": [
+    {
+      "id": "269.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "269.1": [
+    {
+      "id": "269.1.0",
+      "nombre": "0-CONCEPCION"
+    }
+  ],
+  "269.2": [
+    {
+      "id": "269.2.16",
+      "nombre": "16-LIBERACION"
+    }
+  ],
+  "269.3": [
+    {
+      "id": "269.3.27",
+      "nombre": "27-PIRIBEBUY"
+    }
+  ],
+  "269.5": [
+    {
+      "id": "269.5.3",
+      "nombre": "3-CAAGUAZU"
+    },
+    {
+      "id": "269.5.34",
+      "nombre": "34-TEMBIAPORA"
+    }
+  ],
+  "269.6": [
+    {
+      "id": "269.6.2",
+      "nombre": "2-3 DE MAYO"
+    }
+  ],
+  "269.7": [
+    {
+      "id": "269.7.27",
+      "nombre": "27-ITAPUA POTY"
+    },
+    {
+      "id": "269.7.37",
+      "nombre": "37-NATALIO"
+    }
+  ],
+  "269.9": [
+    {
+      "id": "269.9.17",
+      "nombre": "17-QUIINDY"
+    },
+    {
+      "id": "269.9.21",
+      "nombre": "21-SAN ROQUE GONZALEZ"
+    }
+  ],
+  "269.10": [
+    {
+      "id": "269.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    },
+    {
+      "id": "269.10.3",
+      "nombre": "3-DOMINGO MARTINEZ DE IRALA"
+    },
+    {
+      "id": "269.10.5",
+      "nombre": "5-HERNANDARIAS"
+    }
+  ],
+  "269.11": [
+    {
+      "id": "269.11.0",
+      "nombre": "0-AREGUA"
+    },
+    {
+      "id": "269.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "269.11.25",
+      "nombre": "25-SAN ANTONIO"
+    },
+    {
+      "id": "269.11.27",
+      "nombre": "27-SAN LORENZO"
+    }
+  ],
+  "269.15": [
+    {
+      "id": "269.15.0",
+      "nombre": "0-VILLA HAYES"
+    },
+    {
+      "id": "269.15.2",
+      "nombre": "2-CAMPO ACEVAL"
+    }
+  ],
+  "282.1": [
+    {
+      "id": "282.1.3",
+      "nombre": "3-HORQUETA"
+    }
+  ],
+  "282.2": [
+    {
+      "id": "282.2.5",
+      "nombre": "5-CAPIIVARY"
+    },
+    {
+      "id": "282.2.7",
+      "nombre": "7-CHORE"
+    },
+    {
+      "id": "282.2.11",
+      "nombre": "11-GRAL. F. RESQUIN"
+    },
+    {
+      "id": "282.2.13",
+      "nombre": "13-GUAJAYVI"
+    },
+    {
+      "id": "282.2.21",
+      "nombre": "21-SAN ESTANISLAO"
+    },
+    {
+      "id": "282.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    },
+    {
+      "id": "282.2.32",
+      "nombre": "32-YRYBUCUA"
+    }
+  ],
+  "282.5": [
+    {
+      "id": "282.5.3",
+      "nombre": "3-CAAGUAZU"
+    },
+    {
+      "id": "282.5.9",
+      "nombre": "9-DR.J. E. ESTIGARRIBIA"
+    },
+    {
+      "id": "282.5.11",
+      "nombre": "11-DR. JUAN M. FRUTOS"
+    },
+    {
+      "id": "282.5.23",
+      "nombre": "23-RAUL ARSENIO OVIEDO"
+    },
+    {
+      "id": "282.5.25",
+      "nombre": "25-REPATRIACION"
+    }
+  ],
+  "282.6": [
+    {
+      "id": "282.6.0",
+      "nombre": "0-CAAZAPA"
+    }
+  ],
+  "282.7": [
+    {
+      "id": "282.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "282.7.17",
+      "nombre": "17-EDELIRA"
+    },
+    {
+      "id": "282.7.37",
+      "nombre": "37-NATALIO"
+    },
+    {
+      "id": "282.7.47",
+      "nombre": "47-SAN JUAN DEL PARANA"
+    },
+    {
+      "id": "282.7.51",
+      "nombre": "51-SAN RAFAEL DEL PARANA"
+    },
+    {
+      "id": "282.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    }
+  ],
+  "282.9": [
+    {
+      "id": "282.9.1",
+      "nombre": "1-ACAHAY"
+    }
+  ],
+  "282.10": [
+    {
+      "id": "282.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    },
+    {
+      "id": "282.10.5",
+      "nombre": "5-HERNANDARIAS"
+    },
+    {
+      "id": "282.10.9",
+      "nombre": "9-ITAKYRY"
+    },
+    {
+      "id": "282.10.11",
+      "nombre": "11-JUAN E. O’LEARY"
+    },
+    {
+      "id": "282.10.17",
+      "nombre": "17-MINGA GUAZU"
+    },
+    {
+      "id": "282.10.19",
+      "nombre": "19-MINGA PORA"
+    },
+    {
+      "id": "282.10.25",
+      "nombre": "25-PRESIDENTE FRANCO"
+    },
+    {
+      "id": "282.10.29",
+      "nombre": "29-SAN CRISTOBAL"
+    }
+  ],
+  "282.11": [
+    {
+      "id": "282.11.1",
+      "nombre": "1-CAPIATA"
+    },
+    {
+      "id": "282.11.15",
+      "nombre": "15-LIMPIO"
+    },
+    {
+      "id": "282.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "282.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "282.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "282.14": [
+    {
+      "id": "282.14.7",
+      "nombre": "7-KATUETE"
+    },
+    {
+      "id": "282.14.12",
+      "nombre": "12-MARACANA"
+    },
+    {
+      "id": "282.14.13",
+      "nombre": "13-SAN ISIDRO CURUGUATY"
+    }
+  ],
+  "282.15": [
+    {
+      "id": "282.15.7",
+      "nombre": "7-PUERTO PINASCO"
+    }
+  ],
+  "276.1": [
+    {
+      "id": "276.1.3",
+      "nombre": "3-HORQUETA"
+    },
+    {
+      "id": "276.1.4",
+      "nombre": "4-SGTO.JOSE FELIX LOPEZ"
+    },
+    {
+      "id": "276.1.9",
+      "nombre": "9-YBY YA’U"
+    },
+    {
+      "id": "276.1.11",
+      "nombre": "11-ARROYITO"
+    }
+  ],
+  "276.2": [
+    {
+      "id": "276.2.11",
+      "nombre": "11-GRAL. F. RESQUIN"
+    },
+    {
+      "id": "276.2.32",
+      "nombre": "32-YRYBUCUA"
+    }
+  ],
+  "276.3": [
+    {
+      "id": "276.3.9",
+      "nombre": "9-CARAGUATAY"
+    },
+    {
+      "id": "276.3.19",
+      "nombre": "19-JUAN DE MENA"
+    },
+    {
+      "id": "276.3.31",
+      "nombre": "31-SAN JOSE OBRERO"
+    }
+  ],
+  "276.5": [
+    {
+      "id": "276.5.0",
+      "nombre": "0-CORONEL OVIEDO"
+    },
+    {
+      "id": "276.5.1",
+      "nombre": "1-3 DE FEBRERO"
+    },
+    {
+      "id": "276.5.9",
+      "nombre": "9-DR.J. E. ESTIGARRIBIA"
+    },
+    {
+      "id": "276.5.17",
+      "nombre": "17-FRANCISCO SOLANO LOPEZ"
+    },
+    {
+      "id": "276.5.20",
+      "nombre": "20-NUEVA TOLEDO"
+    },
+    {
+      "id": "276.5.23",
+      "nombre": "23-RAUL ARSENIO OVIEDO"
+    },
+    {
+      "id": "276.5.25",
+      "nombre": "25-REPATRIACION"
+    },
+    {
+      "id": "276.5.33",
+      "nombre": "33-SIMON BOLIVAR"
+    },
+    {
+      "id": "276.5.34",
+      "nombre": "34-TEMBIAPORA"
+    }
+  ],
+  "276.6": [
+    {
+      "id": "276.6.0",
+      "nombre": "0-CAAZAPA"
+    },
+    {
+      "id": "276.6.2",
+      "nombre": "2-3 DE MAYO"
+    },
+    {
+      "id": "276.6.3",
+      "nombre": "3-BUENA VISTA"
+    },
+    {
+      "id": "276.6.5",
+      "nombre": "5-DR. MOISES BERTONI"
+    },
+    {
+      "id": "276.6.17",
+      "nombre": "17-YUTY"
+    }
+  ],
+  "276.7": [
+    {
+      "id": "276.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "276.7.11",
+      "nombre": "11-CARLOS ANTONIO LOPEZ"
+    },
+    {
+      "id": "276.7.17",
+      "nombre": "17-EDELIRA"
+    },
+    {
+      "id": "276.7.27",
+      "nombre": "27-ITAPUA POTY"
+    },
+    {
+      "id": "276.7.51",
+      "nombre": "51-SAN RAFAEL DEL PARANA"
+    }
+  ],
+  "276.8": [
+    {
+      "id": "276.8.0",
+      "nombre": "0-SAN JUAN BAUTISTA"
+    },
+    {
+      "id": "276.8.3",
+      "nombre": "3-SAN IGNACIO"
+    },
+    {
+      "id": "276.8.5",
+      "nombre": "5-SAN MIGUEL"
+    },
+    {
+      "id": "276.8.7",
+      "nombre": "7-SAN PATRICIO"
+    }
+  ],
+  "276.10": [
+    {
+      "id": "276.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    }
+  ],
+  "276.11": [
+    {
+      "id": "276.11.0",
+      "nombre": "0-AREGUA"
+    },
+    {
+      "id": "276.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "276.11.11",
+      "nombre": "11-J. AUGUSTO SALDIVAR"
+    },
+    {
+      "id": "276.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "276.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "276.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "276.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "276.14": [
+    {
+      "id": "276.14.1",
+      "nombre": "1-CORPUS CHRISTI"
+    },
+    {
+      "id": "276.14.12",
+      "nombre": "12-MARACANA"
+    },
+    {
+      "id": "276.14.13",
+      "nombre": "13-SAN ISIDRO CURUGUATY"
+    },
+    {
+      "id": "276.14.16",
+      "nombre": "16-YASY CAÑY"
+    },
+    {
+      "id": "276.14.17",
+      "nombre": "17-YPE JHU"
+    }
+  ],
+  "270.0": [
+    {
+      "id": "270.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "270.1": [
+    {
+      "id": "270.1.0",
+      "nombre": "0-CONCEPCION"
+    },
+    {
+      "id": "270.1.11",
+      "nombre": "11-ARROYITO"
+    }
+  ],
+  "270.2": [
+    {
+      "id": "270.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    },
+    {
+      "id": "270.2.29",
+      "nombre": "29-VILLA DEL ROSARIO"
+    }
+  ],
+  "270.3": [
+    {
+      "id": "270.3.0",
+      "nombre": "0-CAACUPE"
+    }
+  ],
+  "270.4": [
+    {
+      "id": "270.4.13",
+      "nombre": "13-INDEPENDENCIA"
+    }
+  ],
+  "270.6": [
+    {
+      "id": "270.6.0",
+      "nombre": "0-CAAZAPA"
+    },
+    {
+      "id": "270.6.3",
+      "nombre": "3-BUENA VISTA"
+    }
+  ],
+  "270.7": [
+    {
+      "id": "270.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "270.7.11",
+      "nombre": "11-CARLOS ANTONIO LOPEZ"
+    },
+    {
+      "id": "270.7.13",
+      "nombre": "13-CARMEN DEL PARANA"
+    },
+    {
+      "id": "270.7.17",
+      "nombre": "17-EDELIRA"
+    },
+    {
+      "id": "270.7.21",
+      "nombre": "21-GENERAL ARTIGAS"
+    },
+    {
+      "id": "270.7.45",
+      "nombre": "45-SAN COSME Y DAMIAN"
+    },
+    {
+      "id": "270.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    },
+    {
+      "id": "270.7.57",
+      "nombre": "57-YATYTAY"
+    }
+  ],
+  "270.8": [
+    {
+      "id": "270.8.1",
+      "nombre": "1-AYOLAS"
+    }
+  ],
+  "270.10": [
+    {
+      "id": "270.10.5",
+      "nombre": "5-HERNANDARIAS"
+    },
+    {
+      "id": "270.10.11",
+      "nombre": "11-JUAN E. O’LEARY"
+    }
+  ],
+  "270.11": [
+    {
+      "id": "270.11.0",
+      "nombre": "0-AREGUA"
+    },
+    {
+      "id": "270.11.1",
+      "nombre": "1-CAPIATA"
+    },
+    {
+      "id": "270.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "270.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "270.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "270.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "270.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "270.11.23",
+      "nombre": "23-ÑEMBY"
+    },
+    {
+      "id": "270.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "270.11.29",
+      "nombre": "29-VILLA ELISA"
+    },
+    {
+      "id": "270.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "270.13": [
+    {
+      "id": "270.13.0",
+      "nombre": "0-PEDRO J. CABALLERO"
+    }
+  ],
+  "270.14": [
+    {
+      "id": "270.14.12",
+      "nombre": "12-MARACANA"
+    },
+    {
+      "id": "270.14.16",
+      "nombre": "16-YASY CAÑY"
+    }
+  ],
+  "270.15": [
+    {
+      "id": "270.15.0",
+      "nombre": "0-VILLA HAYES"
+    },
+    {
+      "id": "270.15.1",
+      "nombre": "1-BENJAMIN ACEVAL"
+    },
+    {
+      "id": "270.15.9",
+      "nombre": "9-TTE. IRALA FERNANDEZ"
+    }
+  ],
+  "270.16": [
+    {
+      "id": "270.16.3",
+      "nombre": "3-BAHIA NEGRA"
+    }
+  ],
+  "270.17": [
+    {
+      "id": "270.17.1",
+      "nombre": "1-LOMA PLATA"
+    },
+    {
+      "id": "270.17.3",
+      "nombre": "3-MCAL. ESTIGARRIBIA"
+    },
+    {
+      "id": "270.17.4",
+      "nombre": "4-BOQUERON"
+    }
+  ],
+  "281.0": [
+    {
+      "id": "281.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "281.1": [
+    {
+      "id": "281.1.3",
+      "nombre": "3-HORQUETA"
+    },
+    {
+      "id": "281.1.7",
+      "nombre": "7-SAN LAZARO"
+    }
+  ],
+  "281.2": [
+    {
+      "id": "281.2.16",
+      "nombre": "16-LIBERACION"
+    },
+    {
+      "id": "281.2.21",
+      "nombre": "21-SAN ESTANISLAO"
+    }
+  ],
+  "281.3": [
+    {
+      "id": "281.3.29",
+      "nombre": "29-SAN BERNARDINO"
+    },
+    {
+      "id": "281.3.35",
+      "nombre": "35-TOBATI"
+    }
+  ],
+  "281.5": [
+    {
+      "id": "281.5.7",
+      "nombre": "7-DR. CECILIO BAEZ"
+    },
+    {
+      "id": "281.5.9",
+      "nombre": "9-DR.J. E. ESTIGARRIBIA"
+    },
+    {
+      "id": "281.5.27",
+      "nombre": "27-SAN JOAQUIN"
+    }
+  ],
+  "281.7": [
+    {
+      "id": "281.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "281.7.1",
+      "nombre": "1-ALTO VERA"
+    },
+    {
+      "id": "281.7.11",
+      "nombre": "11-CARLOS ANTONIO LOPEZ"
+    },
+    {
+      "id": "281.7.17",
+      "nombre": "17-EDELIRA"
+    },
+    {
+      "id": "281.7.37",
+      "nombre": "37-NATALIO"
+    },
+    {
+      "id": "281.7.47",
+      "nombre": "47-SAN JUAN DEL PARANA"
+    }
+  ],
+  "281.9": [
+    {
+      "id": "281.9.1",
+      "nombre": "1-ACAHAY"
+    },
+    {
+      "id": "281.9.21",
+      "nombre": "21-SAN ROQUE GONZALEZ"
+    }
+  ],
+  "281.11": [
+    {
+      "id": "281.11.1",
+      "nombre": "1-CAPIATA"
+    },
+    {
+      "id": "281.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "281.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "281.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "281.11.15",
+      "nombre": "15-LIMPIO"
+    },
+    {
+      "id": "281.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "281.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "281.11.25",
+      "nombre": "25-SAN ANTONIO"
+    },
+    {
+      "id": "281.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "281.11.29",
+      "nombre": "29-VILLA ELISA"
+    },
+    {
+      "id": "281.11.33",
+      "nombre": "33-YPACARAI"
+    },
+    {
+      "id": "281.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "281.12": [
+    {
+      "id": "281.12.17",
+      "nombre": "17-MAYOR J. MARTINEZ"
+    },
+    {
+      "id": "281.12.19",
+      "nombre": "19-PASO DE PATRIA"
+    }
+  ],
+  "281.15": [
+    {
+      "id": "281.15.0",
+      "nombre": "0-VILLA HAYES"
+    }
+  ],
+  "275.0": [
+    {
+      "id": "275.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "275.1": [
+    {
+      "id": "275.1.0",
+      "nombre": "0-CONCEPCION"
+    },
+    {
+      "id": "275.1.3",
+      "nombre": "3-HORQUETA"
+    }
+  ],
+  "275.2": [
+    {
+      "id": "275.2.5",
+      "nombre": "5-CAPIIVARY"
+    },
+    {
+      "id": "275.2.13",
+      "nombre": "13-GUAJAYVI"
+    },
+    {
+      "id": "275.2.16",
+      "nombre": "16-LIBERACION"
+    },
+    {
+      "id": "275.2.22",
+      "nombre": "22-SAN VICENTE PANCHOLO"
+    },
+    {
+      "id": "275.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    },
+    {
+      "id": "275.2.31",
+      "nombre": "31-YATAITY DEL NORTE"
+    }
+  ],
+  "275.4": [
+    {
+      "id": "275.4.0",
+      "nombre": "0-VILLARRICA"
+    },
+    {
+      "id": "275.4.19",
+      "nombre": "19-JOSE A. FASSARDI"
+    }
+  ],
+  "275.5": [
+    {
+      "id": "275.5.23",
+      "nombre": "23-RAUL ARSENIO OVIEDO"
+    }
+  ],
+  "275.6": [
+    {
+      "id": "275.6.2",
+      "nombre": "2-3 DE MAYO"
+    },
+    {
+      "id": "275.6.15",
+      "nombre": "15-TAVAI"
+    },
+    {
+      "id": "275.6.17",
+      "nombre": "17-YUTY"
+    }
+  ],
+  "275.7": [
+    {
+      "id": "275.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "275.7.15",
+      "nombre": "15-CORONEL BOGADO"
+    },
+    {
+      "id": "275.7.17",
+      "nombre": "17-EDELIRA"
+    },
+    {
+      "id": "275.7.21",
+      "nombre": "21-GENERAL ARTIGAS"
+    },
+    {
+      "id": "275.7.51",
+      "nombre": "51-SAN RAFAEL DEL PARANA"
+    }
+  ],
+  "275.8": [
+    {
+      "id": "275.8.3",
+      "nombre": "3-SAN IGNACIO"
+    },
+    {
+      "id": "275.8.11",
+      "nombre": "11-SANTA ROSA"
+    }
+  ],
+  "275.9": [
+    {
+      "id": "275.9.15",
+      "nombre": "15-PIRAYU"
+    }
+  ],
+  "275.10": [
+    {
+      "id": "275.10.17",
+      "nombre": "17-MINGA GUAZU"
+    },
+    {
+      "id": "275.10.19",
+      "nombre": "19-MINGA PORA"
+    }
+  ],
+  "275.11": [
+    {
+      "id": "275.11.0",
+      "nombre": "0-AREGUA"
+    },
+    {
+      "id": "275.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "275.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "275.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "275.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    }
+  ],
+  "275.14": [
+    {
+      "id": "275.14.16",
+      "nombre": "16-YASY CAÑY"
+    },
+    {
+      "id": "275.14.20",
+      "nombre": "20-LAUREL"
+    }
+  ],
+  "275.17": [
+    {
+      "id": "275.17.3",
+      "nombre": "3-MCAL. ESTIGARRIBIA"
+    }
+  ],
+  "272.0": [
+    {
+      "id": "272.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "272.7": [
+    {
+      "id": "272.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "272.7.15",
+      "nombre": "15-CORONEL BOGADO"
+    },
+    {
+      "id": "272.7.35",
+      "nombre": "35-MAYOR OTAÑO"
+    },
+    {
+      "id": "272.7.39",
+      "nombre": "39-NUEVA ALBORADA"
+    },
+    {
+      "id": "272.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    }
+  ],
+  "272.10": [
+    {
+      "id": "272.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    },
+    {
+      "id": "272.10.17",
+      "nombre": "17-MINGA GUAZU"
+    }
+  ],
+  "280.4": [
+    {
+      "id": "280.4.1",
+      "nombre": "1-BORJA"
+    }
+  ],
+  "280.11": [
+    {
+      "id": "280.11.27",
+      "nombre": "27-SAN LORENZO"
+    }
+  ],
+  "280.17": [
+    {
+      "id": "280.17.3",
+      "nombre": "3-MCAL. ESTIGARRIBIA"
+    }
+  ],
+  "273.0": [
+    {
+      "id": "273.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "273.2": [
+    {
+      "id": "273.2.31",
+      "nombre": "31-YATAITY DEL NORTE"
+    }
+  ],
+  "273.5": [
+    {
+      "id": "273.5.17",
+      "nombre": "17-FRANCISCO SOLANO LOPEZ"
+    }
+  ],
+  "273.8": [
+    {
+      "id": "273.8.3",
+      "nombre": "3-SAN IGNACIO"
+    }
+  ],
+  "273.10": [
+    {
+      "id": "273.10.19",
+      "nombre": "19-MINGA PORA"
+    }
+  ],
+  "273.14": [
+    {
+      "id": "273.14.18",
+      "nombre": "18-YBYRAROVANA"
+    }
+  ],
+  "273.15": [
+    {
+      "id": "273.15.0",
+      "nombre": "0-VILLA HAYES"
+    },
+    {
+      "id": "273.15.1",
+      "nombre": "1-BENJAMIN ACEVAL"
+    }
+  ],
+  "287.0": [
+    {
+      "id": "287.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "287.1": [
+    {
+      "id": "287.1.0",
+      "nombre": "0-CONCEPCION"
+    },
+    {
+      "id": "287.1.1",
+      "nombre": "1-BELEN"
+    },
+    {
+      "id": "287.1.2",
+      "nombre": "2-AZOTEY"
+    },
+    {
+      "id": "287.1.3",
+      "nombre": "3-HORQUETA"
+    },
+    {
+      "id": "287.1.4",
+      "nombre": "4-SGTO.JOSE FELIX LOPEZ"
+    },
+    {
+      "id": "287.1.5",
+      "nombre": "5-LORETO"
+    },
+    {
+      "id": "287.1.6",
+      "nombre": "6-SAN CARLOS DEL APA"
+    },
+    {
+      "id": "287.1.7",
+      "nombre": "7-SAN LAZARO"
+    },
+    {
+      "id": "287.1.8",
+      "nombre": "8-SAN ALFREDO"
+    },
+    {
+      "id": "287.1.9",
+      "nombre": "9-YBY YA’U"
+    },
+    {
+      "id": "287.1.10",
+      "nombre": "10-PASO BARRETO"
+    },
+    {
+      "id": "287.1.11",
+      "nombre": "11-ARROYITO"
+    },
+    {
+      "id": "287.1.12",
+      "nombre": "12-PASO HORQUETA"
+    },
+    {
+      "id": "287.1.13",
+      "nombre": "13-ITACUA"
+    }
+  ],
+  "287.2": [
+    {
+      "id": "287.2.0",
+      "nombre": "0-SAN PEDRO DEL YCUAMANDYYU"
+    },
+    {
+      "id": "287.2.1",
+      "nombre": "1-25 DE DICIEMBRE"
+    },
+    {
+      "id": "287.2.3",
+      "nombre": "3-ANTEQUERA"
+    },
+    {
+      "id": "287.2.5",
+      "nombre": "5-CAPIIVARY"
+    },
+    {
+      "id": "287.2.7",
+      "nombre": "7-CHORE"
+    },
+    {
+      "id": "287.2.9",
+      "nombre": "9-GRAL. ELIZARDO AQUINO"
+    },
+    {
+      "id": "287.2.11",
+      "nombre": "11-GRAL. F. RESQUIN"
+    },
+    {
+      "id": "287.2.13",
+      "nombre": "13-GUAJAYVI"
+    },
+    {
+      "id": "287.2.15",
+      "nombre": "15-ITACURUBI DEL ROSARIO"
+    },
+    {
+      "id": "287.2.16",
+      "nombre": "16-LIBERACION"
+    },
+    {
+      "id": "287.2.17",
+      "nombre": "17-LIMA"
+    },
+    {
+      "id": "287.2.19",
+      "nombre": "19-NUEVA GERMANIA"
+    },
+    {
+      "id": "287.2.21",
+      "nombre": "21-SAN ESTANISLAO"
+    },
+    {
+      "id": "287.2.22",
+      "nombre": "22-SAN VICENTE PANCHOLO"
+    },
+    {
+      "id": "287.2.23",
+      "nombre": "23-SAN PABLO"
+    },
+    {
+      "id": "287.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    },
+    {
+      "id": "287.2.25",
+      "nombre": "25-TACUATI"
+    },
+    {
+      "id": "287.2.27",
+      "nombre": "27-UNION"
+    },
+    {
+      "id": "287.2.29",
+      "nombre": "29-VILLA DEL ROSARIO"
+    },
+    {
+      "id": "287.2.31",
+      "nombre": "31-YATAITY DEL NORTE"
+    },
+    {
+      "id": "287.2.32",
+      "nombre": "32-YRYBUCUA"
+    },
+    {
+      "id": "287.2.33",
+      "nombre": "33-SAN JOSE DEL ROSARIO"
+    }
+  ],
+  "287.3": [
+    {
+      "id": "287.3.0",
+      "nombre": "0-CAACUPE"
+    },
+    {
+      "id": "287.3.1",
+      "nombre": "1-1RO. DE MARZO"
+    },
+    {
+      "id": "287.3.3",
+      "nombre": "3-ALTOS"
+    },
+    {
+      "id": "287.3.5",
+      "nombre": "5-ARROYOS Y ESTEROS"
+    },
+    {
+      "id": "287.3.7",
+      "nombre": "7-ATYRA"
+    },
+    {
+      "id": "287.3.9",
+      "nombre": "9-CARAGUATAY"
+    },
+    {
+      "id": "287.3.11",
+      "nombre": "11-EMBOSCADA"
+    },
+    {
+      "id": "287.3.13",
+      "nombre": "13-EUSEBIO AYALA"
+    },
+    {
+      "id": "287.3.15",
+      "nombre": "15-ISLA PUCU"
+    },
+    {
+      "id": "287.3.17",
+      "nombre": "17-ITACURUBI DE LA CORDILLERA"
+    },
+    {
+      "id": "287.3.19",
+      "nombre": "19-JUAN DE MENA"
+    },
+    {
+      "id": "287.3.21",
+      "nombre": "21-LOMA GRANDE"
+    },
+    {
+      "id": "287.3.23",
+      "nombre": "23-MBOCAYATY DEL YHAGUY"
+    },
+    {
+      "id": "287.3.25",
+      "nombre": "25-NUEVA COLOMBIA"
+    },
+    {
+      "id": "287.3.27",
+      "nombre": "27-PIRIBEBUY"
+    },
+    {
+      "id": "287.3.29",
+      "nombre": "29-SAN BERNARDINO"
+    },
+    {
+      "id": "287.3.31",
+      "nombre": "31-SAN JOSE OBRERO"
+    },
+    {
+      "id": "287.3.33",
+      "nombre": "33-SANTA ELENA"
+    },
+    {
+      "id": "287.3.35",
+      "nombre": "35-TOBATI"
+    },
+    {
+      "id": "287.3.37",
+      "nombre": "37-VALENZUELA"
+    }
+  ],
+  "287.4": [
+    {
+      "id": "287.4.0",
+      "nombre": "0-VILLARRICA"
+    },
+    {
+      "id": "287.4.1",
+      "nombre": "1-BORJA"
+    },
+    {
+      "id": "287.4.3",
+      "nombre": "3-CAP. MAURICIO JOSE TROCHE"
+    },
+    {
+      "id": "287.4.5",
+      "nombre": "5-CORONEL MARTINEZ"
+    },
+    {
+      "id": "287.4.7",
+      "nombre": "7-DR. BOTRELL"
+    },
+    {
+      "id": "287.4.9",
+      "nombre": "9-FELIX PEREZ CARDOZO"
+    },
+    {
+      "id": "287.4.11",
+      "nombre": "11-GRAL. E. A. GARAY"
+    },
+    {
+      "id": "287.4.13",
+      "nombre": "13-INDEPENDENCIA"
+    },
+    {
+      "id": "287.4.15",
+      "nombre": "15-ITAPE"
+    },
+    {
+      "id": "287.4.17",
+      "nombre": "17-ITURBE"
+    },
+    {
+      "id": "287.4.19",
+      "nombre": "19-JOSE A. FASSARDI"
+    },
+    {
+      "id": "287.4.21",
+      "nombre": "21-MBOCAYATY DEL GUAIRA"
+    },
+    {
+      "id": "287.4.23",
+      "nombre": "23-NATALICIO TALAVERA"
+    },
+    {
+      "id": "287.4.25",
+      "nombre": "25-ÑUMI"
+    },
+    {
+      "id": "287.4.27",
+      "nombre": "27-PASO YOBAI"
+    },
+    {
+      "id": "287.4.29",
+      "nombre": "29-SAN SALVADOR"
+    },
+    {
+      "id": "287.4.30",
+      "nombre": "30-TEBICUARY"
+    },
+    {
+      "id": "287.4.31",
+      "nombre": "31-YATAITY DEL GUAIRA"
+    }
+  ],
+  "287.5": [
+    {
+      "id": "287.5.0",
+      "nombre": "0-CORONEL OVIEDO"
+    },
+    {
+      "id": "287.5.1",
+      "nombre": "1-3 DE FEBRERO"
+    },
+    {
+      "id": "287.5.3",
+      "nombre": "3-CAAGUAZU"
+    },
+    {
+      "id": "287.5.5",
+      "nombre": "5-CARAYAO"
+    },
+    {
+      "id": "287.5.7",
+      "nombre": "7-DR. CECILIO BAEZ"
+    },
+    {
+      "id": "287.5.9",
+      "nombre": "9-DR.J. E. ESTIGARRIBIA"
+    },
+    {
+      "id": "287.5.11",
+      "nombre": "11-DR. JUAN M. FRUTOS"
+    },
+    {
+      "id": "287.5.13",
+      "nombre": "13-JOSE DOMINGO OCAMPOS"
+    },
+    {
+      "id": "287.5.15",
+      "nombre": "15-LA PASTORA"
+    },
+    {
+      "id": "287.5.17",
+      "nombre": "17-FRANCISCO SOLANO LOPEZ"
+    },
+    {
+      "id": "287.5.19",
+      "nombre": "19-NUEVA LONDRES"
+    },
+    {
+      "id": "287.5.20",
+      "nombre": "20-NUEVA TOLEDO"
+    },
+    {
+      "id": "287.5.21",
+      "nombre": "21-R.I. 3 CORRALES"
+    },
+    {
+      "id": "287.5.23",
+      "nombre": "23-RAUL ARSENIO OVIEDO"
+    },
+    {
+      "id": "287.5.25",
+      "nombre": "25-REPATRIACION"
+    },
+    {
+      "id": "287.5.27",
+      "nombre": "27-SAN JOAQUIN"
+    },
+    {
+      "id": "287.5.29",
+      "nombre": "29-SAN JOSE DE LOS ARROYOS"
+    },
+    {
+      "id": "287.5.31",
+      "nombre": "31-SANTA ROSA DEL MBUTUY"
+    },
+    {
+      "id": "287.5.33",
+      "nombre": "33-SIMON BOLIVAR"
+    },
+    {
+      "id": "287.5.34",
+      "nombre": "34-TEMBIAPORA"
+    },
+    {
+      "id": "287.5.35",
+      "nombre": "35-VAQUERIA"
+    },
+    {
+      "id": "287.5.37",
+      "nombre": "37-YHU"
+    }
+  ],
+  "287.6": [
+    {
+      "id": "287.6.0",
+      "nombre": "0-CAAZAPA"
+    },
+    {
+      "id": "287.6.1",
+      "nombre": "1-ABAI"
+    },
+    {
+      "id": "287.6.2",
+      "nombre": "2-3 DE MAYO"
+    },
+    {
+      "id": "287.6.3",
+      "nombre": "3-BUENA VISTA"
+    },
+    {
+      "id": "287.6.5",
+      "nombre": "5-DR. MOISES BERTONI"
+    },
+    {
+      "id": "287.6.7",
+      "nombre": "7-FULGENCIO YEGROS"
+    },
+    {
+      "id": "287.6.9",
+      "nombre": "9-GRAL. MORINIGO"
+    },
+    {
+      "id": "287.6.11",
+      "nombre": "11-MACIEL"
+    },
+    {
+      "id": "287.6.13",
+      "nombre": "13-SAN JUAN NEPOMUCENO"
+    },
+    {
+      "id": "287.6.15",
+      "nombre": "15-TAVAI"
+    },
+    {
+      "id": "287.6.17",
+      "nombre": "17-YUTY"
+    }
+  ],
+  "287.7": [
+    {
+      "id": "287.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "287.7.1",
+      "nombre": "1-ALTO VERA"
+    },
+    {
+      "id": "287.7.3",
+      "nombre": "3-BELLA VISTA"
+    },
+    {
+      "id": "287.7.5",
+      "nombre": "5-CAMBYRETA"
+    },
+    {
+      "id": "287.7.7",
+      "nombre": "7-CAPITAN MEZA"
+    },
+    {
+      "id": "287.7.9",
+      "nombre": "9-CAPITAN MIRANDA"
+    },
+    {
+      "id": "287.7.11",
+      "nombre": "11-CARLOS ANTONIO LOPEZ"
+    },
+    {
+      "id": "287.7.13",
+      "nombre": "13-CARMEN DEL PARANA"
+    },
+    {
+      "id": "287.7.15",
+      "nombre": "15-CORONEL BOGADO"
+    },
+    {
+      "id": "287.7.17",
+      "nombre": "17-EDELIRA"
+    },
+    {
+      "id": "287.7.19",
+      "nombre": "19-FRAM"
+    },
+    {
+      "id": "287.7.21",
+      "nombre": "21-GENERAL ARTIGAS"
+    },
+    {
+      "id": "287.7.23",
+      "nombre": "23-GENERAL DELGADO"
+    },
+    {
+      "id": "287.7.25",
+      "nombre": "25-HOHENAU"
+    },
+    {
+      "id": "287.7.27",
+      "nombre": "27-ITAPUA POTY"
+    },
+    {
+      "id": "287.7.29",
+      "nombre": "29-JESUS"
+    },
+    {
+      "id": "287.7.31",
+      "nombre": "31-JOSE LEANDRO OVIEDO"
+    },
+    {
+      "id": "287.7.33",
+      "nombre": "33-LA PAZ"
+    },
+    {
+      "id": "287.7.35",
+      "nombre": "35-MAYOR OTAÑO"
+    },
+    {
+      "id": "287.7.37",
+      "nombre": "37-NATALIO"
+    },
+    {
+      "id": "287.7.39",
+      "nombre": "39-NUEVA ALBORADA"
+    },
+    {
+      "id": "287.7.41",
+      "nombre": "41-OBLIGADO"
+    },
+    {
+      "id": "287.7.43",
+      "nombre": "43-PIRAPO"
+    },
+    {
+      "id": "287.7.45",
+      "nombre": "45-SAN COSME Y DAMIAN"
+    },
+    {
+      "id": "287.7.47",
+      "nombre": "47-SAN JUAN DEL PARANA"
+    },
+    {
+      "id": "287.7.49",
+      "nombre": "49-SAN PEDRO DEL PARANA"
+    },
+    {
+      "id": "287.7.51",
+      "nombre": "51-SAN RAFAEL DEL PARANA"
+    },
+    {
+      "id": "287.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    },
+    {
+      "id": "287.7.55",
+      "nombre": "55-TRINIDAD"
+    },
+    {
+      "id": "287.7.57",
+      "nombre": "57-YATYTAY"
+    }
+  ],
+  "287.8": [
+    {
+      "id": "287.8.0",
+      "nombre": "0-SAN JUAN BAUTISTA"
+    },
+    {
+      "id": "287.8.1",
+      "nombre": "1-AYOLAS"
+    },
+    {
+      "id": "287.8.3",
+      "nombre": "3-SAN IGNACIO"
+    },
+    {
+      "id": "287.8.5",
+      "nombre": "5-SAN MIGUEL"
+    },
+    {
+      "id": "287.8.7",
+      "nombre": "7-SAN PATRICIO"
+    },
+    {
+      "id": "287.8.9",
+      "nombre": "9-SANTA MARIA"
+    },
+    {
+      "id": "287.8.11",
+      "nombre": "11-SANTA ROSA"
+    },
+    {
+      "id": "287.8.13",
+      "nombre": "13-SANTIAGO"
+    },
+    {
+      "id": "287.8.15",
+      "nombre": "15-VILLA FLORIDA"
+    },
+    {
+      "id": "287.8.17",
+      "nombre": "17-YAVEVYRY"
+    }
+  ],
+  "287.9": [
+    {
+      "id": "287.9.0",
+      "nombre": "0-PARAGUARI"
+    },
+    {
+      "id": "287.9.1",
+      "nombre": "1-ACAHAY"
+    },
+    {
+      "id": "287.9.3",
+      "nombre": "3-CAAPUCU"
+    },
+    {
+      "id": "287.9.5",
+      "nombre": "5-CARAPEGUA"
+    },
+    {
+      "id": "287.9.7",
+      "nombre": "7-ESCOBAR"
+    },
+    {
+      "id": "287.9.9",
+      "nombre": "9-GRAL. BERNARDINO CABALLERO"
+    },
+    {
+      "id": "287.9.11",
+      "nombre": "11-LA COLMENA"
+    },
+    {
+      "id": "287.9.12",
+      "nombre": "12-MARIA ANTONIA"
+    },
+    {
+      "id": "287.9.13",
+      "nombre": "13-MBUYAPEY"
+    },
+    {
+      "id": "287.9.15",
+      "nombre": "15-PIRAYU"
+    },
+    {
+      "id": "287.9.17",
+      "nombre": "17-QUIINDY"
+    },
+    {
+      "id": "287.9.19",
+      "nombre": "19-QUYQUYHO"
+    },
+    {
+      "id": "287.9.21",
+      "nombre": "21-SAN ROQUE GONZALEZ"
+    },
+    {
+      "id": "287.9.23",
+      "nombre": "23-SAPUCAI"
+    },
+    {
+      "id": "287.9.25",
+      "nombre": "25-TEBICUARYMI"
+    },
+    {
+      "id": "287.9.27",
+      "nombre": "27-YAGUARON"
+    },
+    {
+      "id": "287.9.29",
+      "nombre": "29-YBYCUI"
+    },
+    {
+      "id": "287.9.31",
+      "nombre": "31-YBYTYMI"
+    }
+  ],
+  "287.10": [
+    {
+      "id": "287.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    },
+    {
+      "id": "287.10.1",
+      "nombre": "1-DR. J. L. MALLORQUIN"
+    },
+    {
+      "id": "287.10.2",
+      "nombre": "2-DR. RAUL PEÑA"
+    },
+    {
+      "id": "287.10.3",
+      "nombre": "3-DOMINGO MARTINEZ DE IRALA"
+    },
+    {
+      "id": "287.10.5",
+      "nombre": "5-HERNANDARIAS"
+    },
+    {
+      "id": "287.10.7",
+      "nombre": "7-IRUÑA"
+    },
+    {
+      "id": "287.10.9",
+      "nombre": "9-ITAKYRY"
+    },
+    {
+      "id": "287.10.11",
+      "nombre": "11-JUAN E. O’LEARY"
+    },
+    {
+      "id": "287.10.13",
+      "nombre": "13-LOS CEDRALES"
+    },
+    {
+      "id": "287.10.15",
+      "nombre": "15-MBARACAYU"
+    },
+    {
+      "id": "287.10.17",
+      "nombre": "17-MINGA GUAZU"
+    },
+    {
+      "id": "287.10.19",
+      "nombre": "19-MINGA PORA"
+    },
+    {
+      "id": "287.10.21",
+      "nombre": "21-NARANJAL"
+    },
+    {
+      "id": "287.10.23",
+      "nombre": "23-ÑACUNDAY"
+    },
+    {
+      "id": "287.10.25",
+      "nombre": "25-PRESIDENTE FRANCO"
+    },
+    {
+      "id": "287.10.27",
+      "nombre": "27-SAN ALBERTO"
+    },
+    {
+      "id": "287.10.29",
+      "nombre": "29-SAN CRISTOBAL"
+    },
+    {
+      "id": "287.10.30",
+      "nombre": "30-SANTA FE DEL PARANA"
+    },
+    {
+      "id": "287.10.31",
+      "nombre": "31-SANTA RITA"
+    },
+    {
+      "id": "287.10.33",
+      "nombre": "33-SANTA ROSA DEL MONDAY"
+    },
+    {
+      "id": "287.10.34",
+      "nombre": "34-TAVAPY"
+    },
+    {
+      "id": "287.10.35",
+      "nombre": "35-YGUAZU"
+    }
+  ],
+  "287.11": [
+    {
+      "id": "287.11.0",
+      "nombre": "0-AREGUA"
+    },
+    {
+      "id": "287.11.1",
+      "nombre": "1-CAPIATA"
+    },
+    {
+      "id": "287.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "287.11.5",
+      "nombre": "5-GUARAMBARE"
+    },
+    {
+      "id": "287.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "287.11.9",
+      "nombre": "9-ITAUGUA"
+    },
+    {
+      "id": "287.11.11",
+      "nombre": "11-J. AUGUSTO SALDIVAR"
+    },
+    {
+      "id": "287.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "287.11.15",
+      "nombre": "15-LIMPIO"
+    },
+    {
+      "id": "287.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "287.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "287.11.21",
+      "nombre": "21-NUEVA ITALIA"
+    },
+    {
+      "id": "287.11.23",
+      "nombre": "23-ÑEMBY"
+    },
+    {
+      "id": "287.11.25",
+      "nombre": "25-SAN ANTONIO"
+    },
+    {
+      "id": "287.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "287.11.29",
+      "nombre": "29-VILLA ELISA"
+    },
+    {
+      "id": "287.11.31",
+      "nombre": "31-VILLETA"
+    },
+    {
+      "id": "287.11.33",
+      "nombre": "33-YPACARAI"
+    },
+    {
+      "id": "287.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "287.12": [
+    {
+      "id": "287.12.0",
+      "nombre": "0-PILAR"
+    },
+    {
+      "id": "287.12.1",
+      "nombre": "1-ALBERDI"
+    },
+    {
+      "id": "287.12.3",
+      "nombre": "3-CERRITO"
+    },
+    {
+      "id": "287.12.5",
+      "nombre": "5-DESMOCHADOS"
+    },
+    {
+      "id": "287.12.7",
+      "nombre": "7-GRAL. JOSE E. DIAZ"
+    },
+    {
+      "id": "287.12.9",
+      "nombre": "9-GUAZU CUA"
+    },
+    {
+      "id": "287.12.11",
+      "nombre": "11-HUMAITA"
+    },
+    {
+      "id": "287.12.13",
+      "nombre": "13-ISLA UMBU"
+    },
+    {
+      "id": "287.12.15",
+      "nombre": "15-LAURELES"
+    },
+    {
+      "id": "287.12.17",
+      "nombre": "17-MAYOR J. MARTINEZ"
+    },
+    {
+      "id": "287.12.19",
+      "nombre": "19-PASO DE PATRIA"
+    },
+    {
+      "id": "287.12.21",
+      "nombre": "21-SAN JUAN BAUTISTA"
+    },
+    {
+      "id": "287.12.23",
+      "nombre": "23-TACUARAS"
+    },
+    {
+      "id": "287.12.25",
+      "nombre": "25-VILLA FRANCA"
+    },
+    {
+      "id": "287.12.27",
+      "nombre": "27-VILLA OLIVA"
+    },
+    {
+      "id": "287.12.29",
+      "nombre": "29-VILLALBIN"
+    }
+  ],
+  "287.13": [
+    {
+      "id": "287.13.0",
+      "nombre": "0-PEDRO J. CABALLERO"
+    },
+    {
+      "id": "287.13.1",
+      "nombre": "1-BELLA VISTA"
+    },
+    {
+      "id": "287.13.3",
+      "nombre": "3-CAPITAN BADO"
+    },
+    {
+      "id": "287.13.4",
+      "nombre": "4-ZANJA PYTA"
+    },
+    {
+      "id": "287.13.5",
+      "nombre": "5-KARAPAI"
+    },
+    {
+      "id": "287.13.6",
+      "nombre": "6-CERRO CORA"
+    }
+  ],
+  "287.14": [
+    {
+      "id": "287.14.0",
+      "nombre": "0-SALTO DEL GUAIRA"
+    },
+    {
+      "id": "287.14.1",
+      "nombre": "1-CORPUS CHRISTI"
+    },
+    {
+      "id": "287.14.3",
+      "nombre": "3-FRANCISCO CABALLERO ALVAREZ"
+    },
+    {
+      "id": "287.14.5",
+      "nombre": "5-ITANARA"
+    },
+    {
+      "id": "287.14.7",
+      "nombre": "7-KATUETE"
+    },
+    {
+      "id": "287.14.9",
+      "nombre": "9-LA PALOMA"
+    },
+    {
+      "id": "287.14.11",
+      "nombre": "11-NUEVA ESPERANZA"
+    },
+    {
+      "id": "287.14.12",
+      "nombre": "12-MARACANA"
+    },
+    {
+      "id": "287.14.13",
+      "nombre": "13-SAN ISIDRO CURUGUATY"
+    },
+    {
+      "id": "287.14.14",
+      "nombre": "14-PTO. ADELA"
+    },
+    {
+      "id": "287.14.15",
+      "nombre": "15-VILLA YGATIMI"
+    },
+    {
+      "id": "287.14.16",
+      "nombre": "16-YASY CAÑY"
+    },
+    {
+      "id": "287.14.17",
+      "nombre": "17-YPE JHU"
+    },
+    {
+      "id": "287.14.18",
+      "nombre": "18-YBYRAROVANA"
+    },
+    {
+      "id": "287.14.19",
+      "nombre": "19-YBY PYTA"
+    },
+    {
+      "id": "287.14.20",
+      "nombre": "20-LAUREL"
+    }
+  ],
+  "287.15": [
+    {
+      "id": "287.15.0",
+      "nombre": "0-VILLA HAYES"
+    },
+    {
+      "id": "287.15.1",
+      "nombre": "1-BENJAMIN ACEVAL"
+    },
+    {
+      "id": "287.15.2",
+      "nombre": "2-CAMPO ACEVAL"
+    },
+    {
+      "id": "287.15.3",
+      "nombre": "3-FORTIN JOSE FALCON"
+    },
+    {
+      "id": "287.15.4",
+      "nombre": "4-GRAL. JOSE M. BRUGUEZ"
+    },
+    {
+      "id": "287.15.5",
+      "nombre": "5-NANAWA"
+    },
+    {
+      "id": "287.15.6",
+      "nombre": "6-NUEVA ASUNCION"
+    },
+    {
+      "id": "287.15.7",
+      "nombre": "7-PUERTO PINASCO"
+    },
+    {
+      "id": "287.15.9",
+      "nombre": "9-TTE. IRALA FERNANDEZ"
+    },
+    {
+      "id": "287.15.11",
+      "nombre": "11-TTE. ESTEBAN MARTINEZ"
+    }
+  ],
+  "287.16": [
+    {
+      "id": "287.16.0",
+      "nombre": "0-FUERTE OLIMPO"
+    },
+    {
+      "id": "287.16.1",
+      "nombre": "1-PUERTO CASADO"
+    },
+    {
+      "id": "287.16.2",
+      "nombre": "2-CARMELO PERALTA"
+    },
+    {
+      "id": "287.16.3",
+      "nombre": "3-BAHIA NEGRA"
+    }
+  ],
+  "287.17": [
+    {
+      "id": "287.17.0",
+      "nombre": "0-FILADELFIA"
+    },
+    {
+      "id": "287.17.1",
+      "nombre": "1-LOMA PLATA"
+    },
+    {
+      "id": "287.17.3",
+      "nombre": "3-MCAL. ESTIGARRIBIA"
+    },
+    {
+      "id": "287.17.4",
+      "nombre": "4-BOQUERON"
+    }
+  ],
+  "284.1": [
+    {
+      "id": "284.1.0",
+      "nombre": "0-CONCEPCION"
+    },
+    {
+      "id": "284.1.3",
+      "nombre": "3-HORQUETA"
+    }
+  ],
+  "284.2": [
+    {
+      "id": "284.2.9",
+      "nombre": "9-GRAL. ELIZARDO AQUINO"
+    },
+    {
+      "id": "284.2.22",
+      "nombre": "22-SAN VICENTE PANCHOLO"
+    },
+    {
+      "id": "284.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    },
+    {
+      "id": "284.2.31",
+      "nombre": "31-YATAITY DEL NORTE"
+    },
+    {
+      "id": "284.2.32",
+      "nombre": "32-YRYBUCUA"
+    }
+  ],
+  "284.4": [
+    {
+      "id": "284.4.13",
+      "nombre": "13-INDEPENDENCIA"
+    },
+    {
+      "id": "284.4.19",
+      "nombre": "19-JOSE A. FASSARDI"
+    },
+    {
+      "id": "284.4.27",
+      "nombre": "27-PASO YOBAI"
+    },
+    {
+      "id": "284.4.29",
+      "nombre": "29-SAN SALVADOR"
+    }
+  ],
+  "284.5": [
+    {
+      "id": "284.5.1",
+      "nombre": "1-3 DE FEBRERO"
+    },
+    {
+      "id": "284.5.3",
+      "nombre": "3-CAAGUAZU"
+    },
+    {
+      "id": "284.5.25",
+      "nombre": "25-REPATRIACION"
+    },
+    {
+      "id": "284.5.27",
+      "nombre": "27-SAN JOAQUIN"
+    },
+    {
+      "id": "284.5.34",
+      "nombre": "34-TEMBIAPORA"
+    }
+  ],
+  "284.6": [
+    {
+      "id": "284.6.13",
+      "nombre": "13-SAN JUAN NEPOMUCENO"
+    }
+  ],
+  "284.7": [
+    {
+      "id": "284.7.1",
+      "nombre": "1-ALTO VERA"
+    }
+  ],
+  "284.8": [
+    {
+      "id": "284.8.11",
+      "nombre": "11-SANTA ROSA"
+    }
+  ],
+  "284.9": [
+    {
+      "id": "284.9.23",
+      "nombre": "23-SAPUCAI"
+    },
+    {
+      "id": "284.9.29",
+      "nombre": "29-YBYCUI"
+    }
+  ],
+  "284.11": [
+    {
+      "id": "284.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "284.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "284.11.11",
+      "nombre": "11-J. AUGUSTO SALDIVAR"
+    },
+    {
+      "id": "284.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "284.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "284.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "284.11.29",
+      "nombre": "29-VILLA ELISA"
+    },
+    {
+      "id": "284.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "284.14": [
+    {
+      "id": "284.14.3",
+      "nombre": "3-FRANCISCO CABALLERO ALVAREZ"
+    },
+    {
+      "id": "284.14.12",
+      "nombre": "12-MARACANA"
+    },
+    {
+      "id": "284.14.13",
+      "nombre": "13-SAN ISIDRO CURUGUATY"
+    },
+    {
+      "id": "284.14.16",
+      "nombre": "16-YASY CAÑY"
+    },
+    {
+      "id": "284.14.17",
+      "nombre": "17-YPE JHU"
+    },
+    {
+      "id": "284.14.18",
+      "nombre": "18-YBYRAROVANA"
+    }
+  ],
+  "279.0": [
+    {
+      "id": "279.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "279.7": [
+    {
+      "id": "279.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    }
+  ],
+  "279.10": [
+    {
+      "id": "279.10.5",
+      "nombre": "5-HERNANDARIAS"
+    }
+  ],
+  "279.11": [
+    {
+      "id": "279.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "279.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "279.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "279.11.27",
+      "nombre": "27-SAN LORENZO"
+    }
+  ],
+  "283.0": [
+    {
+      "id": "283.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "283.4": [
+    {
+      "id": "283.4.17",
+      "nombre": "17-ITURBE"
+    }
+  ],
+  "283.10": [
+    {
+      "id": "283.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    }
+  ],
+  "283.11": [
+    {
+      "id": "283.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "283.11.23",
+      "nombre": "23-ÑEMBY"
+    }
+  ],
+  "283.13": [
+    {
+      "id": "283.13.5",
+      "nombre": "5-KARAPAI"
+    }
+  ],
+  "283.15": [
+    {
+      "id": "283.15.7",
+      "nombre": "7-PUERTO PINASCO"
+    }
+  ],
+  "286.0": [
+    {
+      "id": "286.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "286.10": [
+    {
+      "id": "286.10.2",
+      "nombre": "2-DR. RAUL PEÑA"
+    },
+    {
+      "id": "286.10.5",
+      "nombre": "5-HERNANDARIAS"
+    }
+  ],
+  "286.11": [
+    {
+      "id": "286.11.13",
+      "nombre": "13-LAMBARE"
+    }
+  ],
+  "286.15": [
+    {
+      "id": "286.15.0",
+      "nombre": "0-VILLA HAYES"
+    }
+  ],
+  "266.0": [
+    {
+      "id": "266.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "266.1": [
+    {
+      "id": "266.1.0",
+      "nombre": "0-CONCEPCION"
+    }
+  ],
+  "266.2": [
+    {
+      "id": "266.2.21",
+      "nombre": "21-SAN ESTANISLAO"
+    }
+  ],
+  "266.3": [
+    {
+      "id": "266.3.17",
+      "nombre": "17-ITACURUBI DE LA CORDILLERA"
+    },
+    {
+      "id": "266.3.29",
+      "nombre": "29-SAN BERNARDINO"
+    }
+  ],
+  "266.4": [
+    {
+      "id": "266.4.0",
+      "nombre": "0-VILLARRICA"
+    }
+  ],
+  "266.5": [
+    {
+      "id": "266.5.9",
+      "nombre": "9-DR.J. E. ESTIGARRIBIA"
+    }
+  ],
+  "266.6": [
+    {
+      "id": "266.6.11",
+      "nombre": "11-MACIEL"
+    }
+  ],
+  "266.7": [
+    {
+      "id": "266.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "266.7.3",
+      "nombre": "3-BELLA VISTA"
+    },
+    {
+      "id": "266.7.7",
+      "nombre": "7-CAPITAN MEZA"
+    },
+    {
+      "id": "266.7.15",
+      "nombre": "15-CORONEL BOGADO"
+    },
+    {
+      "id": "266.7.25",
+      "nombre": "25-HOHENAU"
+    },
+    {
+      "id": "266.7.27",
+      "nombre": "27-ITAPUA POTY"
+    },
+    {
+      "id": "266.7.41",
+      "nombre": "41-OBLIGADO"
+    },
+    {
+      "id": "266.7.43",
+      "nombre": "43-PIRAPO"
+    },
+    {
+      "id": "266.7.55",
+      "nombre": "55-TRINIDAD"
+    }
+  ],
+  "266.8": [
+    {
+      "id": "266.8.0",
+      "nombre": "0-SAN JUAN BAUTISTA"
+    }
+  ],
+  "266.9": [
+    {
+      "id": "266.9.0",
+      "nombre": "0-PARAGUARI"
+    },
+    {
+      "id": "266.9.21",
+      "nombre": "21-SAN ROQUE GONZALEZ"
+    }
+  ],
+  "266.10": [
+    {
+      "id": "266.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    },
+    {
+      "id": "266.10.5",
+      "nombre": "5-HERNANDARIAS"
+    },
+    {
+      "id": "266.10.7",
+      "nombre": "7-IRUÑA"
+    },
+    {
+      "id": "266.10.9",
+      "nombre": "9-ITAKYRY"
+    },
+    {
+      "id": "266.10.19",
+      "nombre": "19-MINGA PORA"
+    },
+    {
+      "id": "266.10.21",
+      "nombre": "21-NARANJAL"
+    },
+    {
+      "id": "266.10.25",
+      "nombre": "25-PRESIDENTE FRANCO"
+    },
+    {
+      "id": "266.10.29",
+      "nombre": "29-SAN CRISTOBAL"
+    },
+    {
+      "id": "266.10.31",
+      "nombre": "31-SANTA RITA"
+    }
+  ],
+  "266.11": [
+    {
+      "id": "266.11.1",
+      "nombre": "1-CAPIATA"
+    },
+    {
+      "id": "266.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "266.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "266.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "266.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "266.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "266.11.23",
+      "nombre": "23-ÑEMBY"
+    },
+    {
+      "id": "266.11.25",
+      "nombre": "25-SAN ANTONIO"
+    },
+    {
+      "id": "266.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "266.11.29",
+      "nombre": "29-VILLA ELISA"
+    },
+    {
+      "id": "266.11.33",
+      "nombre": "33-YPACARAI"
+    }
+  ],
+  "266.12": [
+    {
+      "id": "266.12.0",
+      "nombre": "0-PILAR"
+    },
+    {
+      "id": "266.12.9",
+      "nombre": "9-GUAZU CUA"
+    },
+    {
+      "id": "266.12.17",
+      "nombre": "17-MAYOR J. MARTINEZ"
+    },
+    {
+      "id": "266.12.19",
+      "nombre": "19-PASO DE PATRIA"
+    }
+  ],
+  "266.14": [
+    {
+      "id": "266.14.3",
+      "nombre": "3-FRANCISCO CABALLERO ALVAREZ"
+    }
+  ],
+  "266.15": [
+    {
+      "id": "266.15.0",
+      "nombre": "0-VILLA HAYES"
+    },
+    {
+      "id": "266.15.1",
+      "nombre": "1-BENJAMIN ACEVAL"
+    },
+    {
+      "id": "266.15.9",
+      "nombre": "9-TTE. IRALA FERNANDEZ"
+    }
+  ],
+  "266.16": [
+    {
+      "id": "266.16.3",
+      "nombre": "3-BAHIA NEGRA"
+    }
+  ],
+  "266.17": [
+    {
+      "id": "266.17.0",
+      "nombre": "0-FILADELFIA"
+    },
+    {
+      "id": "266.17.1",
+      "nombre": "1-LOMA PLATA"
+    },
+    {
+      "id": "266.17.4",
+      "nombre": "4-BOQUERON"
+    }
+  ],
+  "278.0": [
+    {
+      "id": "278.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "294.11": [
+    {
+      "id": "294.11.1",
+      "nombre": "1-CAPIATA"
+    },
+    {
+      "id": "294.11.9",
+      "nombre": "9-ITAUGUA"
+    },
+    {
+      "id": "294.11.11",
+      "nombre": "11-J. AUGUSTO SALDIVAR"
+    },
+    {
+      "id": "294.11.15",
+      "nombre": "15-LIMPIO"
+    },
+    {
+      "id": "294.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "294.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "294.11.21",
+      "nombre": "21-NUEVA ITALIA"
+    },
+    {
+      "id": "294.11.23",
+      "nombre": "23-ÑEMBY"
+    },
+    {
+      "id": "294.11.25",
+      "nombre": "25-SAN ANTONIO"
+    },
+    {
+      "id": "294.11.31",
+      "nombre": "31-VILLETA"
+    },
+    {
+      "id": "294.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "271.0": [
+    {
+      "id": "271.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "271.10": [
+    {
+      "id": "271.10.25",
+      "nombre": "25-PRESIDENTE FRANCO"
+    }
+  ],
+  "271.11": [
+    {
+      "id": "271.11.27",
+      "nombre": "27-SAN LORENZO"
+    }
+  ],
+  "271.15": [
+    {
+      "id": "271.15.0",
+      "nombre": "0-VILLA HAYES"
+    }
+  ],
+  "264.0": [
+    {
+      "id": "264.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "264.1": [
+    {
+      "id": "264.1.6",
+      "nombre": "6-SAN CARLOS DEL APA"
+    }
+  ],
+  "264.2": [
+    {
+      "id": "264.2.29",
+      "nombre": "29-VILLA DEL ROSARIO"
+    }
+  ],
+  "264.4": [
+    {
+      "id": "264.4.0",
+      "nombre": "0-VILLARRICA"
+    }
+  ],
+  "264.7": [
+    {
+      "id": "264.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "264.7.5",
+      "nombre": "5-CAMBYRETA"
+    },
+    {
+      "id": "264.7.17",
+      "nombre": "17-EDELIRA"
+    }
+  ],
+  "264.10": [
+    {
+      "id": "264.10.25",
+      "nombre": "25-PRESIDENTE FRANCO"
+    }
+  ],
+  "264.11": [
+    {
+      "id": "264.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "264.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "264.14": [
+    {
+      "id": "264.14.0",
+      "nombre": "0-SALTO DEL GUAIRA"
+    },
+    {
+      "id": "264.14.13",
+      "nombre": "13-SAN ISIDRO CURUGUATY"
+    }
+  ],
+  "264.15": [
+    {
+      "id": "264.15.0",
+      "nombre": "0-VILLA HAYES"
+    }
+  ],
+  "289.1": [
+    {
+      "id": "289.1.4",
+      "nombre": "4-SGTO.JOSE FELIX LOPEZ"
+    }
+  ],
+  "289.2": [
+    {
+      "id": "289.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    }
+  ],
+  "289.3": [
+    {
+      "id": "289.3.11",
+      "nombre": "11-EMBOSCADA"
+    }
+  ],
+  "289.7": [
+    {
+      "id": "289.7.11",
+      "nombre": "11-CARLOS ANTONIO LOPEZ"
+    }
+  ],
+  "289.10": [
+    {
+      "id": "289.10.0",
+      "nombre": "0-CIUDAD DEL ESTE"
+    },
+    {
+      "id": "289.10.17",
+      "nombre": "17-MINGA GUAZU"
+    },
+    {
+      "id": "289.10.25",
+      "nombre": "25-PRESIDENTE FRANCO"
+    }
+  ],
+  "289.11": [
+    {
+      "id": "289.11.25",
+      "nombre": "25-SAN ANTONIO"
+    },
+    {
+      "id": "289.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "289.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "302.4": [
+    {
+      "id": "302.4.5",
+      "nombre": "5-CORONEL MARTINEZ"
+    }
+  ],
+  "291.10": [
+    {
+      "id": "291.10.5",
+      "nombre": "5-HERNANDARIAS"
+    }
+  ],
+  "291.11": [
+    {
+      "id": "291.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "291.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "291.11.17",
+      "nombre": "17-LUQUE"
+    },
+    {
+      "id": "291.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "291.11.27",
+      "nombre": "27-SAN LORENZO"
+    },
+    {
+      "id": "291.11.35",
+      "nombre": "35-YPANE"
+    }
+  ],
+  "291.13": [
+    {
+      "id": "291.13.0",
+      "nombre": "0-PEDRO J. CABALLERO"
+    }
+  ],
+  "300.3": [
+    {
+      "id": "300.3.37",
+      "nombre": "37-VALENZUELA"
+    }
+  ],
+  "297.17": [
+    {
+      "id": "297.17.0",
+      "nombre": "0-FILADELFIA"
+    }
+  ],
+  "299.11": [
+    {
+      "id": "299.11.11",
+      "nombre": "11-J. AUGUSTO SALDIVAR"
+    }
+  ],
+  "277.0": [
+    {
+      "id": "277.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "277.1": [
+    {
+      "id": "277.1.0",
+      "nombre": "0-CONCEPCION"
+    },
+    {
+      "id": "277.1.7",
+      "nombre": "7-SAN LAZARO"
+    }
+  ],
+  "277.2": [
+    {
+      "id": "277.2.23",
+      "nombre": "23-SAN PABLO"
+    }
+  ],
+  "277.3": [
+    {
+      "id": "277.3.35",
+      "nombre": "35-TOBATI"
+    }
+  ],
+  "277.4": [
+    {
+      "id": "277.4.0",
+      "nombre": "0-VILLARRICA"
+    },
+    {
+      "id": "277.4.27",
+      "nombre": "27-PASO YOBAI"
+    }
+  ],
+  "277.7": [
+    {
+      "id": "277.7.0",
+      "nombre": "0-ENCARNACION"
+    },
+    {
+      "id": "277.7.17",
+      "nombre": "17-EDELIRA"
+    },
+    {
+      "id": "277.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    }
+  ],
+  "277.9": [
+    {
+      "id": "277.9.7",
+      "nombre": "7-ESCOBAR"
+    }
+  ],
+  "277.10": [
+    {
+      "id": "277.10.1",
+      "nombre": "1-DR. J. L. MALLORQUIN"
+    },
+    {
+      "id": "277.10.7",
+      "nombre": "7-IRUÑA"
+    },
+    {
+      "id": "277.10.9",
+      "nombre": "9-ITAKYRY"
+    },
+    {
+      "id": "277.10.21",
+      "nombre": "21-NARANJAL"
+    }
+  ],
+  "277.11": [
+    {
+      "id": "277.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "277.11.9",
+      "nombre": "9-ITAUGUA"
+    },
+    {
+      "id": "277.11.13",
+      "nombre": "13-LAMBARE"
+    },
+    {
+      "id": "277.11.19",
+      "nombre": "19-MARIANO R. ALONSO"
+    },
+    {
+      "id": "277.11.25",
+      "nombre": "25-SAN ANTONIO"
+    }
+  ],
+  "277.13": [
+    {
+      "id": "277.13.0",
+      "nombre": "0-PEDRO J. CABALLERO"
+    }
+  ],
+  "277.14": [
+    {
+      "id": "277.14.7",
+      "nombre": "7-KATUETE"
+    },
+    {
+      "id": "277.14.17",
+      "nombre": "17-YPE JHU"
+    },
+    {
+      "id": "277.14.18",
+      "nombre": "18-YBYRAROVANA"
+    }
+  ],
+  "277.15": [
+    {
+      "id": "277.15.0",
+      "nombre": "0-VILLA HAYES"
+    }
+  ],
+  "311.10": [
+    {
+      "id": "311.10.5",
+      "nombre": "5-HERNANDARIAS"
+    }
+  ],
+  "305.2": [
+    {
+      "id": "305.2.27",
+      "nombre": "27-UNION"
+    }
+  ],
+  "308.12": [
+    {
+      "id": "308.12.15",
+      "nombre": "15-LAURELES"
+    }
+  ],
+  "306.5": [
+    {
+      "id": "306.5.20",
+      "nombre": "20-NUEVA TOLEDO"
+    }
+  ],
+  "295.15": [
+    {
+      "id": "295.15.7",
+      "nombre": "7-PUERTO PINASCO"
+    }
+  ],
+  "292.5": [
+    {
+      "id": "292.5.11",
+      "nombre": "11-DR. JUAN M. FRUTOS"
+    }
+  ],
+  "292.10": [
+    {
+      "id": "292.10.9",
+      "nombre": "9-ITAKYRY"
+    }
+  ],
+  "310.10": [
+    {
+      "id": "310.10.5",
+      "nombre": "5-HERNANDARIAS"
+    }
+  ],
+  "274.2": [
+    {
+      "id": "274.2.5",
+      "nombre": "5-CAPIIVARY"
+    }
+  ],
+  "274.7": [
+    {
+      "id": "274.7.1",
+      "nombre": "1-ALTO VERA"
+    }
+  ],
+  "290.10": [
+    {
+      "id": "290.10.30",
+      "nombre": "30-SANTA FE DEL PARANA"
+    }
+  ],
+  "298.3": [
+    {
+      "id": "298.3.29",
+      "nombre": "29-SAN BERNARDINO"
+    }
+  ],
+  "304.7": [
+    {
+      "id": "304.7.53",
+      "nombre": "53-TOMAS ROMERO PEREIRA"
+    }
+  ],
+  "312.10": [
+    {
+      "id": "312.10.5",
+      "nombre": "5-HERNANDARIAS"
+    }
+  ],
+  "288.7": [
+    {
+      "id": "288.7.37",
+      "nombre": "37-NATALIO"
+    }
+  ],
+  "301.3": [
+    {
+      "id": "301.3.3",
+      "nombre": "3-ALTOS"
+    }
+  ],
+  "309.14": [
+    {
+      "id": "309.14.16",
+      "nombre": "16-YASY CAÑY"
+    }
+  ],
+  "296.3": [
+    {
+      "id": "296.3.11",
+      "nombre": "11-EMBOSCADA"
+    }
+  ],
+  "313.14": [
+    {
+      "id": "313.14.0",
+      "nombre": "0-SALTO DEL GUAIRA"
+    }
+  ],
+  "303.7": [
+    {
+      "id": "303.7.57",
+      "nombre": "57-YATYTAY"
+    }
+  ],
+  "307.2": [
+    {
+      "id": "307.2.24",
+      "nombre": "24-SANTA ROSA DEL AGUARAY"
+    }
+  ],
+  "268.0": [
+    {
+      "id": "268.0.0",
+      "nombre": "0-ASUNCION"
+    }
+  ],
+  "285.2": [
+    {
+      "id": "285.2.11",
+      "nombre": "11-GRAL. F. RESQUIN"
+    },
+    {
+      "id": "285.2.16",
+      "nombre": "16-LIBERACION"
+    }
+  ],
+  "285.11": [
+    {
+      "id": "285.11.3",
+      "nombre": "3-FERNANDO DE LA MORA"
+    },
+    {
+      "id": "285.11.7",
+      "nombre": "7-ITA"
+    },
+    {
+      "id": "285.11.17",
+      "nombre": "17-LUQUE"
+    }
+  ],
+  "285.14": [
+    {
+      "id": "285.14.16",
+      "nombre": "16-YASY CAÑY"
+    }
+  ]
+}
